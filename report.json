@@ -1,0 +1,5522 @@
+{
+  "source_url": "https://www.yck2026.fun/yiciyuan/tuyuans/json/id/74.json",
+  "stats": {
+    "total": 848,
+    "ok": 207,
+    "skipped": {
+      "encrypted_rule": 612,
+      "incomplete": 5,
+      "no_search_url": 24
+    }
+  },
+  "converted": 207,
+  "converted_adult_marked": 80,
+  "converted_js_assisted": 107,
+  "converted_declarative": 100,
+  "converted_index": {
+    "yck_mhjia_com_c73218": {
+      "index": 0,
+      "name": "漫画家📱⛅",
+      "url": "http://mhjia.com",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "18🈲"
+    },
+    "yck_wmtt5_com_d402fb": {
+      "index": 1,
+      "name": "污漫天堂🔞",
+      "url": "https://wmtt5.com",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18🈲"
+    },
+    "yck_bakamh_ru_5300f1": {
+      "index": 2,
+      "name": "巴卡漫画",
+      "url": "https://bakamh.ru",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18🈲"
+    },
+    "yck_baka3_me_7c6b24": {
+      "index": 3,
+      "name": "巴卡漫画",
+      "url": "https://baka3.me",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_www_yydsmh_com_69c9a6": {
+      "index": 4,
+      "name": "◯ YYDS",
+      "url": "http://www.yydsmh.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "◯ 漫画"
+    },
+    "yck_api_mangacopy_com_f9ee79": {
+      "index": 5,
+      "name": "◯ 拷贝漫画",
+      "url": "https://api.mangacopy.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "◯ 漫画"
+    },
+    "yck_m_g_mh_org_18f192": {
+      "index": 6,
+      "name": "◯ G站",
+      "url": "https://m.g-mh.org",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "◯ 漫画"
+    },
+    "yck_yemancomic_com_2c23af": {
+      "index": 7,
+      "name": "☄️ 野蛮漫画",
+      "url": "http://yemancomic.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "🪙 漫画"
+    },
+    "yck_www_zcymh_com_0296ef": {
+      "index": 8,
+      "name": "☄️ 最次元",
+      "url": "http://www.zcymh.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "🪙 漫画"
+    },
+    "yck_www_m7478_cn_fca454": {
+      "index": 9,
+      "name": "61漫画",
+      "url": "https://www.m7478.cn",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "🥳🥳"
+    },
+    "yck_m_gmh1234_com_33f006": {
+      "index": 10,
+      "name": "漫画1234",
+      "url": "https://m.gmh1234.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画"
+    },
+    "yck_mhbao_colacomic_com_f94793": {
+      "index": 11,
+      "name": "野蛮漫画",
+      "url": "http://mhbao.colacomic.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_www_mxs13_cc_21e145": {
+      "index": 12,
+      "name": "漫小肆韓漫",
+      "url": "https://www.mxs13.cc",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "翻墙; 禁"
+    },
+    "yck_jjmhw_cc_d1891d": {
+      "index": 13,
+      "name": "爱看漫画网🔞",
+      "url": "https://jjmhw.cc",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "✅"
+    },
+    "yck_m_iimanhuapi_com_21ede2": {
+      "index": 25,
+      "name": "漫画皮",
+      "url": "https://m.iimanhuapi.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_qiximh3_com_098b7a": {
+      "index": 28,
+      "name": "七夕漫画📱💡",
+      "url": "http://qiximh3.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】; 💡【提示】"
+    },
+    "yck_api_duoduomh_1a3_net_2bdf1e": {
+      "index": 35,
+      "name": "多多漫画🅰",
+      "url": "https://api.duoduomh.1a3.net",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】; 🅰【json】"
+    },
+    "yck_m_18mhx_com_53f57c": {
+      "index": 41,
+      "name": "18漫畫(国内可)",
+      "url": "https://m.18mhx.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_www_hentaiclub_net_79e1bd": {
+      "index": 42,
+      "name": "绅士会所",
+      "url": "https://www.hentaiclub.net",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_8se_me_cfaec8": {
+      "index": 43,
+      "name": "8色摄影",
+      "url": "https://8se.me",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_nnhm7_com_9488b1": {
+      "index": 44,
+      "name": "鸟鸟韩漫",
+      "url": "https://nnhm7.com",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞成人向"
+    },
+    "yck_www_ciyuanaaa_lol_7edea4": {
+      "index": 45,
+      "name": "二次元啦",
+      "url": "https://www.ciyuanaaa.lol",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞成人向"
+    },
+    "yck_blossommanhwa_com_zh_acd005": {
+      "index": 46,
+      "name": "Blossommanhwa",
+      "url": "https://blossommanhwa.com/zh",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞成人向"
+    },
+    "yck_nnhanman5_com_12c773": {
+      "index": 47,
+      "name": "鳥鳥韓漫nnhanman5",
+      "url": "https://nnhanman5.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_jm18c_dfg_org_f540e2": {
+      "index": 48,
+      "name": "禁漫(国内，会乱图）",
+      "url": "https://jm18c-dfg.org",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_baozimh_org_6e515a": {
+      "index": 49,
+      "name": "包子漫画",
+      "url": "https://baozimh.org",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_18gallery_com_ad6470": {
+      "index": 50,
+      "name": "18真人图集",
+      "url": "https://18gallery.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_misskon_com_9f05b9": {
+      "index": 51,
+      "name": "MissKon图集",
+      "url": "https://misskon.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_everia_club_add126": {
+      "index": 52,
+      "name": "Everia图集",
+      "url": "https://everia.club",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_buondua_com_6d9ebf": {
+      "index": 53,
+      "name": "Buondua图集",
+      "url": "https://buondua.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_tk_myhl03_sbs_dc5111": {
+      "index": 54,
+      "name": "魅影画廊",
+      "url": "https://tk.myhl03.sbs",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_www_mh250_com_2d80f2": {
+      "index": 55,
+      "name": "中国人能飞",
+      "url": "https://www.mh250.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_nnhm95_com_5b45b6": {
+      "index": 56,
+      "name": "鸟鸟韩漫·直连",
+      "url": "https://nnhm95.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_comic_mkzcdn_com_a4ef1a": {
+      "index": 57,
+      "name": "武芊漫画·直连",
+      "url": "https://comic.mkzcdn.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_www_4khd_com_46eafa": {
+      "index": 58,
+      "name": "4KHD 美图",
+      "url": "https://www.4khd.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_cosplaytele_com_322d83": {
+      "index": 59,
+      "name": "CosplayTele",
+      "url": "https://cosplaytele.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_www_wn09_cfd_339c3a": {
+      "index": 60,
+      "name": "紳士漫畫·国内直连",
+      "url": "https://www.wn09.cfd",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】"
+    },
+    "yck_shenqimanhua_net_4a17bf": {
+      "index": 61,
+      "name": "神奇漫画",
+      "url": "https://shenqimanhua.net",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "国内韩漫"
+    },
+    "yck_waimanhua_com_f7a8a5": {
+      "index": 62,
+      "name": "歪歪漫画",
+      "url": "https://waimanhua.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_m_wmh1234_com_eece71": {
+      "index": 63,
+      "name": "漫画1234",
+      "url": "https://m.wmh1234.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_ssmhw_com_ffd3db": {
+      "index": 64,
+      "name": "直连韩漫网",
+      "url": "https://ssmhw.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_rouman5_com_3c4c67": {
+      "index": 65,
+      "name": "肉漫屋",
+      "url": "https://rouman5.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_www_wnacg_com_5eb27a": {
+      "index": 66,
+      "name": "紳士漫畫",
+      "url": "https://www.wnacg.com",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "18🈲; 🌐【翻墙】"
+    },
+    "yck_www_jjmhw9_top_6b9e9b": {
+      "index": 67,
+      "name": "漫小肆韓漫🔞",
+      "url": "https://www.jjmhw9.top",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "18🈲"
+    },
+    "yck_m_manhuagui_com_b573e9": {
+      "index": 68,
+      "name": "看漫画",
+      "url": "https://m.manhuagui.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画"
+    },
+    "yck_www_jjmhw10_top_bf8386": {
+      "index": 69,
+      "name": "漫小肆韓漫🔞",
+      "url": "https://www.jjmhw10.top",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "18🈲"
+    },
+    "yck_wumtt_org_10a8f3": {
+      "index": 70,
+      "name": "污漫天堂",
+      "url": "https://wumtt.org",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞成人向"
+    },
+    "yck_ikmmh_com_cc09dd": {
+      "index": 102,
+      "name": "波洞",
+      "url": "http://ikmmh.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "❕【发现】"
+    },
+    "yck_yemancomic_com_b4f916": {
+      "index": 112,
+      "name": "野蛮漫画📱📶💡",
+      "url": "https://yemancomic.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "💡【提示】; 📶【运营商】"
+    },
+    "yck_welovemanga_one_fb270e": {
+      "index": 121,
+      "name": "welovemanga",
+      "url": "https://welovemanga.one",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_www_zerobyw_top_a4018f": {
+      "index": 130,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobyw.top",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "💰【付费不能看】"
+    },
+    "yck_www_zerobywps8_com_bde72e": {
+      "index": 131,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywps8.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "💰【付费不能看】"
+    },
+    "yck_www_zerobywblac_com_89d4cc": {
+      "index": 132,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywblac.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "💰【付费不能看】"
+    },
+    "yck_www_zerobywgeat_com_14b535": {
+      "index": 133,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywgeat.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "💰【付费不能看】"
+    },
+    "yck_nnhanman_net_270d48": {
+      "index": 135,
+      "name": "鸟鸟韩漫",
+      "url": "https://nnhanman.net",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18🈲"
+    },
+    "yck_nnhanman_org_5f6401": {
+      "index": 136,
+      "name": "鸟鸟韩漫",
+      "url": "https://nnhanman.org",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "翻墙; 禁"
+    },
+    "yck_manwa4_site_91127f": {
+      "index": 137,
+      "name": "水_漫蛙🔞",
+      "url": "https://manwa4.site",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞【18禁】"
+    },
+    "yck_manwa_vip_694075": {
+      "index": 138,
+      "name": "_漫蛙🔞",
+      "url": "https://manwa.vip",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞【18禁】"
+    },
+    "yck_manwa_one_ec38b4": {
+      "index": 139,
+      "name": "_漫蛙🔞",
+      "url": "https://manwa.one",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞【18禁】"
+    },
+    "yck_manwa2_cc_bf36a7": {
+      "index": 140,
+      "name": "漫蛙🔞",
+      "url": "https://manwa2.cc",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞【18禁】"
+    },
+    "yck_18comic2_top_340e22": {
+      "index": 152,
+      "name": "爱漫画网🔞",
+      "url": "http://18comic2.top",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_www_ikanmh_xyz_a3027e": {
+      "index": 153,
+      "name": "久久漫画网🔞",
+      "url": "https://www.ikanmh.xyz",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_194_36_37_77_8991_6107e0": {
+      "index": 154,
+      "name": "HHHHHH🔞",
+      "url": "http://194.36.37.77:8991",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_52kanmh_top_5a8bee": {
+      "index": 156,
+      "name": "吾爱看漫画网🔞",
+      "url": "http://52kanmh.top",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_www_mxshm_site_267c07": {
+      "index": 157,
+      "name": "韩漫画网🔞",
+      "url": "http://www.mxshm.site",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_wxzmh_top_0eb0eb": {
+      "index": 158,
+      "name": "久久漫画网🔞",
+      "url": "https://wxzmh.top",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_ikanmh_top_dbdec0": {
+      "index": 159,
+      "name": "久久漫画网🔞",
+      "url": "http://ikanmh.top",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_18comic2_top_9e4fab": {
+      "index": 160,
+      "name": "久久漫画网🔞",
+      "url": "https://18comic2.top",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_www_mxshm_top_58d9ec": {
+      "index": 161,
+      "name": "久久漫画网🔞",
+      "url": "http://www.mxshm.top",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_wxzmh_top_booklist_4b39f4": {
+      "index": 162,
+      "name": "久久漫画网🔞",
+      "url": "https://wxzmh.top/booklist",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_cn_webmota_com_9438ac": {
+      "index": 180,
+      "name": "包子漫画cn",
+      "url": "https://cn.webmota.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_cn_czmanga_com_3dd6d4": {
+      "index": 181,
+      "name": "包子漫画cn",
+      "url": "https://cn.czmanga.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_cn_bzmanga_com_ffe7ed": {
+      "index": 182,
+      "name": "包子漫画cn",
+      "url": "https://cn.bzmanga.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画"
+    },
+    "yck_www_zerobywns_com_c5c3c6": {
+      "index": 205,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywns.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "💰【付费不能看】; 💡【提示】"
+    },
+    "yck_m_gaonaojin_com_308f76": {
+      "index": 216,
+      "name": "仙漫网",
+      "url": "https://m.gaonaojin.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_www_zeimh_com_e0aa0a": {
+      "index": 249,
+      "name": "韩漫家🔞",
+      "url": "https://www.zeimh.com",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "漫画🔞"
+    },
+    "yck_www_xiximh_com_6a9507": {
+      "index": 250,
+      "name": "韩漫家",
+      "url": "https://www.xiximh.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "r18"
+    },
+    "yck_m_90mh_org_1175ef": {
+      "index": 290,
+      "name": "90漫画📱📶",
+      "url": "http://m.90mh.org",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "📶【运营商】"
+    },
+    "yck_klmanga_com_6f1001": {
+      "index": 370,
+      "name": "Klmanga🇬🇧",
+      "url": "https://klmanga.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "🇬🇧【英文】"
+    },
+    "yck_www_mhua5_com_29bf37": {
+      "index": 403,
+      "name": "漫画屋",
+      "url": "https://www.mhua5.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_dogemanga_com_ffb951": {
+      "index": 451,
+      "name": "漫畫狗",
+      "url": "https://dogemanga.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "🇯🇵【日漫】"
+    },
+    "yck_www_mh857_cn_183b37": {
+      "index": 545,
+      "name": "漫画857",
+      "url": "http://www.mh857.cn",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_aman8_org_5f3c4a": {
+      "index": 546,
+      "name": "A漫🔞",
+      "url": "https://aman8.org",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18🈲"
+    },
+    "yck_jmcomic_ltd_a99e36": {
+      "index": 547,
+      "name": "禁漫",
+      "url": "https://jmcomic.ltd",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "发现规则语法错误"
+    },
+    "yck_18_comicblade_art_7bb57e": {
+      "index": 548,
+      "name": "禁天漫堂",
+      "url": "https://18-comicblade.art",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18🈲; 发现规则语法错误"
+    },
+    "yck_nnhm7_xyz_2cedf2": {
+      "index": 549,
+      "name": "鸟鸟韩漫",
+      "url": "https://nnhm7.xyz",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18🈲"
+    },
+    "yck_jymh07_com_7ec740": {
+      "index": 550,
+      "name": "九妖漫画👙",
+      "url": "https://jymh07.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_mobile_jymhapp_com_8a316e": {
+      "index": 551,
+      "name": "九妖漫画👙",
+      "url": "https://mobile.jymhapp.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "✅"
+    },
+    "yck_jmcomic_me_b1a058": {
+      "index": 552,
+      "name": "禁漫天堂 🔞🈲",
+      "url": "https://jmcomic.me",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "综合"
+    },
+    "yck_18comic_org_c22236": {
+      "index": 553,
+      "name": "禁漫天堂 🔞🈲",
+      "url": "https://18comic.org",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "综合"
+    },
+    "yck_www_52hah_com_d614e2": {
+      "index": 554,
+      "name": "聚合漫画屋",
+      "url": "https://www.52hah.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_jmcomic1_me_1f4647": {
+      "index": 555,
+      "name": "禁漫天堂",
+      "url": "https://jmcomic1.me",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "综合"
+    },
+    "yck_hanime1_me_comics_cb571e": {
+      "index": 556,
+      "name": "hani",
+      "url": "https://hanime1.me/comics",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "综合"
+    },
+    "yck_18comic_now_xyz_c6f0bb": {
+      "index": 557,
+      "name": "禁漫天堂",
+      "url": "https://18comic-now.xyz",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "综合"
+    },
+    "yck_18comic_palworld_vip_d03bd2": {
+      "index": 558,
+      "name": "禁漫天堂",
+      "url": "https://18comic-palworld.vip",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "综合"
+    },
+    "yck_18comic_vip_07e1df": {
+      "index": 559,
+      "name": "禁漫天堂",
+      "url": "https://18comic.vip",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "综合"
+    },
+    "yck_mh_ixacg_top_7b5902": {
+      "index": 562,
+      "name": "皑雪漫画",
+      "url": "https://mh.ixacg.top",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_manwa_me_25b4a3": {
+      "index": 563,
+      "name": "漫蛙🌐🔞",
+      "url": "https://manwa.me",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞【18禁】; 🌐【翻墙】"
+    },
+    "yck_manwasq_cc_288ecd": {
+      "index": 564,
+      "name": "漫蛙电信可用",
+      "url": "https://manwasq.cc",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "大陆可用"
+    },
+    "yck_manwaso_cc_ea4683": {
+      "index": 565,
+      "name": "漫蛙电信可用",
+      "url": "https://manwaso.cc",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "大陆可用"
+    },
+    "yck_manwaso_cc_2388d7": {
+      "index": 566,
+      "name": "漫蛙电信可用",
+      "url": "http://manwaso.cc",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "大陆可用"
+    },
+    "yck_www_yymanhua_com_782a63": {
+      "index": 567,
+      "name": "漫蛙电信可用",
+      "url": "https://www.yymanhua.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "大陆可用"
+    },
+    "yck_manwasb_cc_f33456": {
+      "index": 568,
+      "name": "漫蛙",
+      "url": "https://manwasb.cc",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "大陆可用"
+    },
+    "yck_lmanhua_com_6d2fc7": {
+      "index": 569,
+      "name": "飞翔漫画",
+      "url": "https://lmanhua.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_www_haokantxt_com_43eedc": {
+      "index": 570,
+      "name": "漫趣阁",
+      "url": "https://www.haokantxt.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_jm_comic2_org_92b9b1": {
+      "index": 571,
+      "name": "禁漫天堂 🔞",
+      "url": "https://jm-comic2.org",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_nnhanman_com_db5f6f": {
+      "index": 580,
+      "name": "鸟鸟韩漫",
+      "url": "https://nnhanman.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_jmcomic2_me_86f5c0": {
+      "index": 584,
+      "name": "禁漫天堂 🔞",
+      "url": "https://jmcomic2.me",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_jm_comic1_cc_d7ccd6": {
+      "index": 585,
+      "name": "禁漫天堂 🔞",
+      "url": "https://jm-comic1.cc",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_jmcomic_mobi_9eca85": {
+      "index": 586,
+      "name": "禁漫天堂 18cc🔞",
+      "url": "https://jmcomic.mobi",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_jmcomic3_cc_5d2637": {
+      "index": 587,
+      "name": "禁漫天堂 3cc🔞",
+      "url": "https://jmcomic3.cc",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_mh_9xxsm_com_d9e8d6": {
+      "index": 650,
+      "name": "Go追漫",
+      "url": "https://mh.9xxsm.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "国漫"
+    },
+    "yck_rimanzhijia_com_s_ead540": {
+      "index": 653,
+      "name": "日漫之家",
+      "url": "https://rimanzhijia.com#s",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "❄️❄️"
+    },
+    "yck_kxkmh_top_05b8e9": {
+      "index": 654,
+      "name": "开心看漫画",
+      "url": "https://kxkmh.top",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "❄️❄️"
+    },
+    "yck_aman5_com_5b97b1": {
+      "index": 655,
+      "name": "A漫",
+      "url": "https://aman5.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "❄️❄️"
+    },
+    "yck_aicomic_org_e7e7aa": {
+      "index": 656,
+      "name": "AIOCMIC",
+      "url": "https://aicomic.org",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "🥳🥳"
+    },
+    "yck_m_dongman_la_af4429": {
+      "index": 657,
+      "name": "漫啦",
+      "url": "https://m.dongman.la",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "💎"
+    },
+    "yck_godamh_com_aeed2b": {
+      "index": 658,
+      "name": "🍊Go漫画",
+      "url": "https://godamh.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画🪙"
+    },
+    "yck_rumanhua_com_439db3": {
+      "index": 671,
+      "name": "如漫画",
+      "url": "https://rumanhua.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_www_guomanwang_com_e17d6a": {
+      "index": 679,
+      "name": "国漫网",
+      "url": "https://www.guomanwang.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_dumanwu_com_a55ae9": {
+      "index": 680,
+      "name": "读漫屋",
+      "url": "https://dumanwu.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_m_haoguoman_net_6fe69c": {
+      "index": 681,
+      "name": "好国漫",
+      "url": "https://m.haoguoman.net",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_www_zhuzhumh_com_88ee99": {
+      "index": 682,
+      "name": "猪猪漫画",
+      "url": "https://www.zhuzhumh.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_www_8comic_com_a932d4": {
+      "index": 687,
+      "name": "無限動漫",
+      "url": "https://www.8comic.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_www_mangaread_org_37605c": {
+      "index": 689,
+      "name": "MangaRead",
+      "url": "https://www.mangaread.org",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "🇬🇧【英语】"
+    },
+    "yck_cn_baozimhcn_com_161406": {
+      "index": 690,
+      "name": "◯ 包子漫画web",
+      "url": "https://cn.baozimhcn.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "◯ 漫画; 备用"
+    },
+    "yck_www_55comic_com_524118": {
+      "index": 692,
+      "name": "污污漫画🔞🌐",
+      "url": "https://www.55comic.com",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_jmcomic_rocks_58f529": {
+      "index": 693,
+      "name": "禁漫天堂 🔞",
+      "url": "https://jmcomic.rocks",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "综合"
+    },
+    "yck_jmcomic_asia_3c40ba": {
+      "index": 695,
+      "name": "禁漫天堂 🔞",
+      "url": "https://jmcomic.asia",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "综合"
+    },
+    "yck_jmcomic_moe_a1969c": {
+      "index": 696,
+      "name": "阅读分享",
+      "url": "https://jmcomic.moe",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "综合"
+    },
+    "yck_m_roumh_com_f050a4": {
+      "index": 697,
+      "name": "肉色漫画",
+      "url": "https://m.roumh.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_www_ikanwzd_top_08ece5": {
+      "index": 698,
+      "name": "久久漫画网🔞",
+      "url": "https://www.ikanwzd.top",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "漫画🔞"
+    },
+    "yck_jmcomic1_onl_0e8d80": {
+      "index": 700,
+      "name": "禁漫天堂 🔞",
+      "url": "https:////jmcomic1.onl",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "综合"
+    },
+    "yck_18comic2_biz_ea58fb": {
+      "index": 701,
+      "name": "禁漫天堂",
+      "url": "https://18comic2.biz",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_18comic3_art_cee001": {
+      "index": 702,
+      "name": "禁漫天堂3🔞",
+      "url": "https://18comic3.art",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_jmcomic2_onl_510ec8": {
+      "index": 703,
+      "name": "禁漫天堂 🔞",
+      "url": "https:////jmcomic2.onl",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "综合"
+    },
+    "yck_m_manhuaju_com_aa67d2": {
+      "index": 704,
+      "name": "漫画居",
+      "url": "http://m.manhuaju.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_jmcomic1_group_a87bd8": {
+      "index": 706,
+      "name": "禁漫天堂 18cc🔞",
+      "url": "https://jmcomic1.group",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_www_kanbl_com_6326b4": {
+      "index": 709,
+      "name": "BL漫画",
+      "url": "https://www.kanbl.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_jmcomic1_cc_f66a13": {
+      "index": 711,
+      "name": "禁漫天堂cc🔞",
+      "url": "https://jmcomic1.cc",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_https_18comic2_one_cf_chl_js_0dedfe": {
+      "index": 716,
+      "name": "禁漫天堂🔞",
+      "url": "https://https://18comic2.one/?__cf_chl_jschl_tk__=69592bfcc4e6033828b7655b38ba87681781ec8f-1620649642-0-AbUKXGE3fR7Fm5xD4GE9r5iJz2DfS3m",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_r18manga_xyz_3d3c3f": {
+      "index": 717,
+      "name": "瘋情漫畫🔞",
+      "url": "https://r18manga.xyz",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "天域战歌"
+    },
+    "yck_www_guoguom_com_e648a3": {
+      "index": 724,
+      "name": "果果漫画",
+      "url": "https://www.guoguom.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_www_mumumh_com_fce86d": {
+      "index": 725,
+      "name": "梦游漫画🌐",
+      "url": "https://www.mumumh.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "🌐【翻墙】"
+    },
+    "yck_www_wlhanman_net_b7b062": {
+      "index": 730,
+      "name": "污哩漫画",
+      "url": "https://www.wlhanman.net",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "🔞漫画"
+    },
+    "yck_jmcomic4_cc_fd693a": {
+      "index": 732,
+      "name": "禁漫天堂 18cc🔞",
+      "url": "https://jmcomic4.cc",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_jusebao_co_d6b50a": {
+      "index": 733,
+      "name": "小姐姐漫画",
+      "url": "https://jusebao.co",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "🇰🇷【韩漫】"
+    },
+    "yck_18comic3_biz_852696": {
+      "index": 736,
+      "name": "禁漫天堂",
+      "url": "https://18comic3.biz",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_jmcomic1_city_9f8fdc": {
+      "index": 737,
+      "name": "禁漫天堂 🔞",
+      "url": "https://jmcomic1.city",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "综合"
+    },
+    "yck_18comic2_one_cf_chl_jschl_tk_db4071": {
+      "index": 738,
+      "name": "地狱",
+      "url": "https://18comic2.one/?__cf_chl_jschl_tk__=69592bfcc4e6033828b7655b38ba87681781ec8f-1620649642-0-AbUKXGE3fR7Fm5xD4GE9r5iJz2DfS3m",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_jmcomic1_rocks_ae33eb": {
+      "index": 739,
+      "name": "禁漫天堂 🔞",
+      "url": "https://jmcomic1.rocks",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "综合"
+    },
+    "yck_18comic_art_2de649": {
+      "index": 742,
+      "name": "禁漫天堂🔞",
+      "url": "https://18comic.art",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_18comic_cc_18297c": {
+      "index": 743,
+      "name": "禁漫天堂 18cc🔞",
+      "url": "https://18comic.cc",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_18comic2_art_e58435": {
+      "index": 744,
+      "name": "禁漫天堂2🔞",
+      "url": "https://18comic2.art",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_18comic_bet_28e797": {
+      "index": 747,
+      "name": "禁漫天堂🔞",
+      "url": "https://18comic.bet",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_18comic1_art_a95088": {
+      "index": 748,
+      "name": "禁漫天堂1🔞",
+      "url": "https://18comic1.art",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_m_baobaoman_com_f381ec": {
+      "index": 750,
+      "name": "邪恶道🔞",
+      "url": "http://m.baobaoman.com",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_jmcomic_cc_a97d3b": {
+      "index": 754,
+      "name": "禁漫天堂cc🔞",
+      "url": "https://Jmcomic.cc",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18"
+    },
+    "yck_jmcomic1_win_f5dad3": {
+      "index": 755,
+      "name": "禁漫天堂 🔞",
+      "url": "https://jmcomic1.win",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "综合"
+    },
+    "yck_m_zwenquan_com_7cbe42": {
+      "index": 769,
+      "name": "邪恶集🔞",
+      "url": "http://m.zwenquan.com",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "🔞"
+    },
+    "yck_18comic2_one_775f57": {
+      "index": 770,
+      "name": "死球",
+      "url": "https://18comic2.one",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "绝望"
+    },
+    "yck_18comic4_biz_f52f0f": {
+      "index": 772,
+      "name": "禁漫天堂",
+      "url": "https://18comic4.biz",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_m_imitui_com_5c9c81": {
+      "index": 781,
+      "name": "爱米推漫画📱🍙",
+      "url": "https://m.imitui.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "🍙【米推】; 💯【稳定】"
+    },
+    "yck_www_haoman8_com_cb1a25": {
+      "index": 787,
+      "name": "好漫8",
+      "url": "http://www.haoman8.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "🌐【翻墙】"
+    },
+    "yck_www_biqug_org_ea03ba": {
+      "index": 789,
+      "name": "笔趣阁漫画",
+      "url": "https://www.biqug.org",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_m_qiman52_com_a07988": {
+      "index": 790,
+      "name": "奇漫屋₁",
+      "url": "http://m.qiman52.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】; 💡【提示】"
+    },
+    "yck_www_ikanmh_xyz_1d2751": {
+      "index": 791,
+      "name": "爱看韩漫",
+      "url": "http://www.ikanmh.xyz",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "18🈲"
+    },
+    "yck_www_acgomh_com_fa6a6f": {
+      "index": 793,
+      "name": "ACG漫画网",
+      "url": "https://www.acgomh.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_www_laimanhua8_com_204496": {
+      "index": 796,
+      "name": "来漫画",
+      "url": "https://www.laimanhua8.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "发现🔰; 混合版🌀"
+    },
+    "yck_www_manhuabaiku_com_dd90a2": {
+      "index": 797,
+      "name": "漫百库",
+      "url": "https://www.manhuabaiku.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_cymh_cc_aa9cf2": {
+      "index": 799,
+      "name": "次元漫画📱📶💡",
+      "url": "https://cymh.cc",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "💡【提示】; 📶【运营商】"
+    },
+    "yck_ymcdnyfqdapp_ikmmh_com_78b1c8": {
+      "index": 800,
+      "name": "波洞",
+      "url": "http://ymcdnyfqdapp.ikmmh.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_manhuatai_org_6a0eeb": {
+      "index": 801,
+      "name": "漫画台₂",
+      "url": "http://manhuatai.org",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_m_qiman53_com_d58700": {
+      "index": 802,
+      "name": "奇漫屋₁",
+      "url": "http://m.qiman53.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "💯【稳定】; 💡【提示】"
+    },
+    "yck_www_godamanga_com_bd0e32": {
+      "index": 803,
+      "name": "G站漫画",
+      "url": "https://www.godamanga.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_www_zerobyw603_com_22ab72": {
+      "index": 805,
+      "name": "ZERO搬运网-M",
+      "url": "http://www.zerobyw603.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "发现🔰; 手机版📱"
+    },
+    "yck_comic_mkzhan_com_12aa19": {
+      "index": 806,
+      "name": "漫客栈-A",
+      "url": "http://comic.mkzhan.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "🅰【json】"
+    },
+    "yck_retsu_org_e37217": {
+      "index": 808,
+      "name": "Retsu",
+      "url": "https://retsu.org",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_komiic_com_b48d48": {
+      "index": 810,
+      "name": "Komiic漫画",
+      "url": "https://komiic.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_manwaq3_vip_69e8d1": {
+      "index": 811,
+      "name": "漫蛙🌐🔞",
+      "url": "https://manwaq3.vip",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞【18禁】; 🌐【翻墙】"
+    },
+    "yck_manwaq1_vip_be0d1b": {
+      "index": 813,
+      "name": "漫蛙🌐🔞",
+      "url": "https://manwaq1.vip",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞【18禁】; 🌐【翻墙】"
+    },
+    "yck_m_qyy158_com_44a9b1": {
+      "index": 814,
+      "name": "风车漫画",
+      "url": "https://m.qyy158.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "❕【发现】"
+    },
+    "yck_fqdm_xyz_f8e84e": {
+      "index": 815,
+      "name": "瘋情漫畫🔞",
+      "url": "https://fqdm.xyz",
+      "adult_marked": true,
+      "js_assisted": false,
+      "group": "天域战歌"
+    },
+    "yck_copymanga_site_8db9f8": {
+      "index": 816,
+      "name": "拷贝漫画💎",
+      "url": "https://copymanga.site",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画💎"
+    },
+    "yck_www_hanmanmianfei_net_bf0994": {
+      "index": 817,
+      "name": "韩漫免费看",
+      "url": "https://www.hanmanmianfei.net",
+      "adult_marked": true,
+      "js_assisted": true,
+      "group": "🔞 漫画"
+    },
+    "yck_rumanhua1_com_eb6a95": {
+      "index": 819,
+      "name": "如漫画",
+      "url": "http://rumanhua1.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_v4api_zaimanhua_com_10d5b6": {
+      "index": 821,
+      "name": "再漫画",
+      "url": "https://v4api.zaimanhua.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_www_177picyy_com_6df80c": {
+      "index": 822,
+      "name": "◯ 177漫画",
+      "url": "https://www.177picyy.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "◯ 漫画"
+    },
+    "yck_18h_mm_cg_com_cdeccd": {
+      "index": 823,
+      "name": "◯ 18H",
+      "url": "https://18h.mm-cg.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "◯ 漫画"
+    },
+    "yck_kuronavi_blog_1514f7": {
+      "index": 824,
+      "name": "kuronavi漫画raw",
+      "url": "https://kuronavi.blog",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "漫画; 日漫; Raw"
+    },
+    "yck_rumanhua2_com_acd2bf": {
+      "index": 825,
+      "name": "如漫画",
+      "url": "http://rumanhua2.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_songzimanhua_com_a56eca": {
+      "index": 830,
+      "name": "松子漫画",
+      "url": "https://songzimanhua.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": ""
+    },
+    "yck_bikahub_net_db4024": {
+      "index": 832,
+      "name": "哔咔漫画(bikahub)",
+      "url": "https://bikahub.net",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": ""
+    },
+    "yck_api_copy202602_com_d8b358": {
+      "index": 833,
+      "name": "◯ 拷贝漫画 2026",
+      "url": "https://api.copy202602.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画"
+    },
+    "yck_www_tuku_cc_c34b42": {
+      "index": 834,
+      "name": "图库漫画",
+      "url": "https://www.tuku.cc",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "自建"
+    },
+    "yck_www_kkwebtoon_com_c5cad6": {
+      "index": 835,
+      "name": "酷看漫画AI版V1.1",
+      "url": "https://www.kkwebtoon.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "自建"
+    },
+    "yck_kkwebtoon_com_11e026": {
+      "index": 836,
+      "name": "酷看漫画AI版V1.4",
+      "url": "https://kkwebtoon.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "自建"
+    },
+    "yck_yumanhua_com_9d6fc4": {
+      "index": 837,
+      "name": "漫画客",
+      "url": "http://yumanhua.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "自建"
+    },
+    "yck_www_wmanhua_com_1fc713": {
+      "index": 838,
+      "name": "W漫画",
+      "url": "https://www.wmanhua.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "自建"
+    },
+    "yck_www_manhuaku_com_cn_c12f06": {
+      "index": 839,
+      "name": "漫画库",
+      "url": "https://www.manhuaku.com.cn",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "自建"
+    },
+    "yck_www_veryim_com_956f85": {
+      "index": 840,
+      "name": "非常爱漫V10",
+      "url": "http://www.veryim.com",
+      "adult_marked": false,
+      "js_assisted": false,
+      "group": "自建"
+    },
+    "yck_www_bengou_co_d2d84b": {
+      "index": 841,
+      "name": "笨狗漫画v18（搜索无封面）",
+      "url": "https://www.bengou.co",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画"
+    },
+    "yck_www_kaixinman_com_352572": {
+      "index": 842,
+      "name": "开心漫",
+      "url": "https://www.kaixinman.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画"
+    },
+    "yck_gfmh_app_3cc23f": {
+      "index": 843,
+      "name": "古风漫画",
+      "url": "https://gfmh.app",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画"
+    },
+    "yck_www_guazimanhua_com_404a0f": {
+      "index": 844,
+      "name": "瓜子漫画（发现页修复）",
+      "url": "https://www.guazimanhua.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画"
+    },
+    "yck_www_dingmanhua_com_042085": {
+      "index": 845,
+      "name": "顶漫画（发现页修复）",
+      "url": "https://www.dingmanhua.com",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画"
+    },
+    "yck_www_tibiu_net_3e4420": {
+      "index": 846,
+      "name": "TIBIU漫画（BL警告）",
+      "url": "https://www.tibiu.net",
+      "adult_marked": false,
+      "js_assisted": true,
+      "group": "漫画"
+    }
+  },
+  "skipped": [
+    {
+      "index": 14,
+      "name": "知音漫客📱💡",
+      "url": "https://m.zymk.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 15,
+      "name": "六漫画-M",
+      "url": "http://m.sixmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 16,
+      "name": "六漫画📱💡",
+      "url": "http://m.6mh67.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 17,
+      "name": "波洞",
+      "url": "https://ymcdnyfqdapp.ikmmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 18,
+      "name": "次元岛",
+      "url": "http://ciyuandao.com/photo",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 19,
+      "name": "唯一图库",
+      "url": "http://www.mmonly.cc/tag/bs1",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 20,
+      "name": "堆糖1",
+      "url": "https://www.duitang.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 21,
+      "name": "堆糖2",
+      "url": "http://www.duitang.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 22,
+      "name": "包子漫画",
+      "url": "https://www.baozimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 23,
+      "name": "动漫之家2",
+      "url": "http://sacg.idmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 24,
+      "name": "动漫之家7",
+      "url": "https://m.idmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 26,
+      "name": "七夕漫画₂",
+      "url": "http://qiximh2.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 27,
+      "name": "壹壹漫画📱🍙",
+      "url": "https://m.manhua11.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 29,
+      "name": "好漫屋💡",
+      "url": "https://app2.haoman6.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 30,
+      "name": "动漫之家w",
+      "url": "https://www.idmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 31,
+      "name": "依依漫画📱",
+      "url": "https://m.yiyimanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 32,
+      "name": "漫画飞📱",
+      "url": "https://m.manhuafei.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 33,
+      "name": "下拉式漫画网📱",
+      "url": "https://m.5freed.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 34,
+      "name": "腐漫画🅰❤️‍🔥",
+      "url": "http://app.fmmhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 36,
+      "name": "乐语漫画📱",
+      "url": "https://leyuman.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 37,
+      "name": "冰氪漫画📱🍙",
+      "url": "https://ikr.ejujiu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 38,
+      "name": "漫画码📱",
+      "url": "https://m.manhuama.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 39,
+      "name": "258漫画网",
+      "url": "https://manhua.5fenxi.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 40,
+      "name": "扑飞漫画📱",
+      "url": "http://m.pufei.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 71,
+      "name": "奇漫屋₁📱💡",
+      "url": "http://m.qiman59.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 72,
+      "name": "漫画1234",
+      "url": "https://www.zxkai.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 73,
+      "name": "飞飞漫画",
+      "url": "http://www.ffmha.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 74,
+      "name": "动漫之家m",
+      "url": "https://manhua.idmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 75,
+      "name": "360漫画💡",
+      "url": "https://www.xd5s.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 76,
+      "name": "六漫画️💡",
+      "url": "http://www.6mh66.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 77,
+      "name": "1316漫画网📱💡",
+      "url": "https://m.mm1316.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 78,
+      "name": "168漫画📱",
+      "url": "https://m.168manhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 79,
+      "name": "码头漫画网📱",
+      "url": "https://m.85iu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 80,
+      "name": "思思漫画📱",
+      "url": "https://m.sisimanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 81,
+      "name": "51漫画网💡",
+      "url": "https://www.51sami.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 82,
+      "name": "7漫画📱",
+      "url": "https://m.mom7.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 83,
+      "name": "猪猪漫画网📱",
+      "url": "http://m.shiyua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 84,
+      "name": "好漫6₁",
+      "url": "https://www.g-lens.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 85,
+      "name": "追书大师",
+      "url": "https://www.zhuishudashi.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 86,
+      "name": "快看漫画💡",
+      "url": "http://kkmh.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 87,
+      "name": "都市漫画📱🍙",
+      "url": "https://mh.dushimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 88,
+      "name": "酷漫屋",
+      "url": "http://www.kumwu2.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 89,
+      "name": "酷漫屋",
+      "url": "http://www.kumw7.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 90,
+      "name": "欢乐漫画网📱",
+      "url": "https://m.0a1t.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 91,
+      "name": "多图网🅿❕",
+      "url": "https://www.duotoo.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 92,
+      "name": "叽哩叽哩🅿❕",
+      "url": "https://www.jiligame.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 93,
+      "name": "得意漫画",
+      "url": "https://mh.dymanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 94,
+      "name": "领域仓库🅿",
+      "url": "http://lyckapp.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 95,
+      "name": "瞎扯🅿",
+      "url": "https://xcxsd.org",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 96,
+      "name": "动漫之家v3🅰",
+      "url": "http://v3api.idmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 97,
+      "name": "漫画吧📱",
+      "url": "https://m.dmhua8.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 98,
+      "name": "鬼罗丽漫画📱❕💡",
+      "url": "http://wap.gllmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 99,
+      "name": "六漫画📱💡",
+      "url": "http://m.6mh66.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 100,
+      "name": "2023.9.1飘影整理",
+      "url": "https:",
+      "reason": "incomplete:ruleSearchList,ruleSearchName,ruleChapterList,ruleChapterName,ruleContentUrl,ruleBookContent"
+    },
+    {
+      "index": 101,
+      "name": "鬼罗丽漫画",
+      "url": "http://m.ymgjmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 103,
+      "name": "57漫画📱",
+      "url": "http://m.wuqimh.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 104,
+      "name": "G站漫画",
+      "url": "https://www.godamh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 105,
+      "name": "卡推漫画📱💡",
+      "url": "https://m.700mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 106,
+      "name": "wallhaven🅿",
+      "url": "https://wallhaven.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 107,
+      "name": "MangaToro💡🇬🇧",
+      "url": "https://mangatoro.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 108,
+      "name": "开车漫画💡💰🇰🇷",
+      "url": "https://18p.fun",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 109,
+      "name": "可米酷",
+      "url": "https://www.comicool.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 110,
+      "name": "漫画看",
+      "url": "https://www.mhkan.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 111,
+      "name": "笔趣阁漫画💡",
+      "url": "https://www.23biquge.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 113,
+      "name": "动漫图片🅿❕",
+      "url": "https://anime-pictures.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 114,
+      "name": "趣话漫画🅰💰",
+      "url": "https://api.iqhmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 115,
+      "name": "漫画看-M",
+      "url": "https://m.mhkan.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 116,
+      "name": "妹子GIF🅿❕",
+      "url": "https://www.meizigif.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 117,
+      "name": "和邪社🅿💡",
+      "url": "https://www.hexieshe.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 118,
+      "name": "Rawdevart💡",
+      "url": "https://rawdevart.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 119,
+      "name": "Voiux 图库🅿💡",
+      "url": "http://gal.voiux.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 120,
+      "name": "香香腐宅",
+      "url": "https://boylove.live",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 122,
+      "name": "Ammmi二次元🅿",
+      "url": "https://www.ammmi.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 123,
+      "name": "漫画柜₂",
+      "url": "https://www.mhgui.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 124,
+      "name": "奇漫屋₂",
+      "url": "http://app.qimanku.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 125,
+      "name": "MangaN",
+      "url": "https://mangant.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 126,
+      "name": "CC漫画网db",
+      "url": "http://www.ccdmb.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 127,
+      "name": "催漫漫画",
+      "url": "http://www.cuiman.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 128,
+      "name": "土豪漫画网📱",
+      "url": "https://m.kawazhuyy.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 129,
+      "name": "522漫画",
+      "url": "https://www.522manhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 134,
+      "name": "鸟鸟韩漫",
+      "url": "https://nnhanman.xyz",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 141,
+      "name": "古风漫画",
+      "url": "https://www.123gf.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 142,
+      "name": "古风漫画📱",
+      "url": "https://m.123gf.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 143,
+      "name": "古风漫画9📱",
+      "url": "https://m.gufengmh9.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 144,
+      "name": "517漫画📱💡",
+      "url": "http://m.517mh.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 145,
+      "name": "云漫画线路2📱💡",
+      "url": "http://yunmanhua2.yueriji.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 146,
+      "name": "土豪漫画网",
+      "url": "https://www.kawazhuyy.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 147,
+      "name": "土豪漫画网",
+      "url": "https://tuhao456.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 148,
+      "name": "久久五叔漫画📱⛅",
+      "url": "http://m.99wushu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 149,
+      "name": "侠漫画📱",
+      "url": "https://m.xiamh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 150,
+      "name": "乐语漫画📱",
+      "url": "https://m.leyuman.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 151,
+      "name": "草莓漫画📱💡",
+      "url": "https://caonmei.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 155,
+      "name": "多多漫画📱",
+      "url": "https://m.duoduomh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 163,
+      "name": "漫画123📱💡",
+      "url": "https://m.manhua123.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 164,
+      "name": "腾讯漫画",
+      "url": "https://m.ac.qq.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 165,
+      "name": "武侠漫画📱",
+      "url": "https://m.wuxiamh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 166,
+      "name": "一起看动漫网📱💡",
+      "url": "http://www.17kdm.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 167,
+      "name": "搜动漫📱",
+      "url": "http://m.soudongman.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 168,
+      "name": "漫画芯📱",
+      "url": "https://m.mhxin.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 169,
+      "name": "🔥亲亲漫画",
+      "url": "http://api.acg.gd",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 170,
+      "name": "夜色漫画📱",
+      "url": "https://www.yeseimg.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 171,
+      "name": "亲亲漫画📱",
+      "url": "https://m.acgcd.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 172,
+      "name": "oh漫画",
+      "url": "https://www.ohmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 173,
+      "name": "冰氪漫画📱",
+      "url": "https://m.icekr.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 174,
+      "name": "漫画搜🅰",
+      "url": "http://mh.zxh.la",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 175,
+      "name": "奇热漫画📱💰",
+      "url": "https://m.qiremanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 176,
+      "name": "SF漫画📱💰",
+      "url": "https://mm.sfacg.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 177,
+      "name": "4399动漫💰",
+      "url": "http://www.4399dmw.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 178,
+      "name": "Boom漫画₁ 🅰💰",
+      "url": "https://sdk.boommanga.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 179,
+      "name": "一拳漫画📱📶",
+      "url": "http://ddmmcc.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 183,
+      "name": "今日漫画📱",
+      "url": "http://m.todaymanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 184,
+      "name": "MangaBat🇬🇧",
+      "url": "https://mangabat.com/web",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 185,
+      "name": "大木漫画📱⛅",
+      "url": "http://m.damumh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 186,
+      "name": "看漫画📱💡🇯🇵",
+      "url": "https://m.kanbook.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 187,
+      "name": "兔兔府",
+      "url": "http://www.tutufu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 188,
+      "name": "naver",
+      "url": "https://m.comic.naver.com/index.nhn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 189,
+      "name": "大角虫📱💰",
+      "url": "https://m.dajiaochongmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 190,
+      "name": "百年漫画📱",
+      "url": "https://m.bnmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 191,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywgbo2.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 192,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywdlss.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 193,
+      "name": "快看漫画",
+      "url": "http://www.zerobyweva.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 194,
+      "name": "ZERO搬运网💰",
+      "url": "http://www.zerobywswit.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 195,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywrevi.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 196,
+      "name": "ZERO搬运网2💰",
+      "url": "http://tw.zerobywpor.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 197,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywzio.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 198,
+      "name": "ZERO搬运网💰",
+      "url": "http://www.zerobywps2.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 199,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywssd.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 200,
+      "name": "ZERO搬运网💰",
+      "url": "http://www.zerobywplus.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 201,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywps5.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 202,
+      "name": "快看漫画💰",
+      "url": "https://m.kuaikanmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 203,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobyw3ds.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 204,
+      "name": "ZERO搬运网💰",
+      "url": "http://www.zerobywpor.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 206,
+      "name": "百年漫画💡",
+      "url": "https://www.bnman.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 207,
+      "name": "百年漫画",
+      "url": "https://www.bnmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 208,
+      "name": "红豆漫🅰",
+      "url": "http://39.105.15.250",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 209,
+      "name": "倾城漫画📱",
+      "url": "http://m.mhba123.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 210,
+      "name": "97漫画网",
+      "url": "https://www.97mhw.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 211,
+      "name": "MangaFox™🌐🇬🇧",
+      "url": "https://ww4.mangafox.online",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 212,
+      "name": "MangaFox™🌐🇬🇧",
+      "url": "https://ww3.mangafox.online",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 213,
+      "name": "笔趣漫画",
+      "url": "http://www.biqug.org",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 214,
+      "name": "ACG和谐漫画📱",
+      "url": "https://m.acgzone.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 215,
+      "name": "蒂亚漫画📱",
+      "url": "https://m.diya1.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 217,
+      "name": "MangaOwl🌐💡🇬🇧",
+      "url": "https://mangaowl.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 218,
+      "name": "MangaRock™🇬🇧",
+      "url": "http://mangarock.club",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 219,
+      "name": "2comic🌐💡",
+      "url": "https://www.comicabc.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 220,
+      "name": "2comic💡",
+      "url": "https://x.twocomic.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 221,
+      "name": "看漫社",
+      "url": "https://www.kanmanshe.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 222,
+      "name": "波乐漫画📱🇰🇷",
+      "url": "https://m.bolemanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 223,
+      "name": "漫画love₂⛅",
+      "url": "https://www.php06.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 224,
+      "name": "漫画love📱⛅",
+      "url": "http://m.php06.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 225,
+      "name": "漫画love📱⛅",
+      "url": "http://vip.php06.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 226,
+      "name": "独漫画📱",
+      "url": "https://m.dumanhhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 227,
+      "name": "MangaHasu™🌐🇬🇧",
+      "url": "http://mangahasu.se",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 228,
+      "name": "RoozFun™💡",
+      "url": "http://www.roozfun.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 229,
+      "name": "x漫画-M",
+      "url": "https://www.xmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 230,
+      "name": "x漫画™📱🇯🇵",
+      "url": "http://www.xmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 231,
+      "name": "x漫画🇯🇵",
+      "url": "https://xmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 232,
+      "name": "x漫画🇯🇵",
+      "url": "http://xmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 233,
+      "name": "漫画呗📱",
+      "url": "https://m.manhuabei.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 234,
+      "name": "39漫画📱",
+      "url": "https://m.manhua39.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 235,
+      "name": "漫画呗",
+      "url": "https://www.manhuabei.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 236,
+      "name": "拷贝漫画📱🇯🇵",
+      "url": "https://copymanga.com/h5",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 237,
+      "name": "八极漫画",
+      "url": "http://www.8jj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 238,
+      "name": "LRY漫画🅰",
+      "url": "http://api.pingcc.cn/?mhname=",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 239,
+      "name": "147漫画网📱⛅",
+      "url": "https://m.i2356.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 240,
+      "name": "webtoon📱💡",
+      "url": "https://us-m.webtoons.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 241,
+      "name": "追追漫画₁🅰",
+      "url": "http://api.ilikemanga.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 242,
+      "name": "土豆漫画网📱",
+      "url": "https://m.xm124.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 243,
+      "name": "HanaScan🇬🇧",
+      "url": "https://hanascan.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 244,
+      "name": "MangaSum🇬🇧",
+      "url": "https://mangasum.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 245,
+      "name": "快看漫画📱💰",
+      "url": "http://m.kuaikanmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 246,
+      "name": "拷贝漫画🇯🇵",
+      "url": "https://copymanga.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 247,
+      "name": "国漫吧",
+      "url": "http://www.guomanba.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 248,
+      "name": "国漫吧",
+      "url": "http://www.guoman8.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 251,
+      "name": "拼拼漫画📱🍙",
+      "url": "https://m.pinmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 252,
+      "name": "酷漫屋📱",
+      "url": "http://m.kuman5.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 253,
+      "name": "漫画天📱💡",
+      "url": "https://m.manhuatian.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 254,
+      "name": "漫画牛📱",
+      "url": "https://m.manhuaniu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 255,
+      "name": "妹子图📱🅿",
+      "url": "https://m.mzitu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 256,
+      "name": "哔哩相簿🅿❕💡",
+      "url": "https://h.bilibili.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 257,
+      "name": "崩坏3漫画",
+      "url": "https://comic.bh3.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 258,
+      "name": "爱米推漫画",
+      "url": "https://www.imitui.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 259,
+      "name": "118漫画™📱⛅",
+      "url": "http://m.ccshwy.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 260,
+      "name": "90漫画",
+      "url": "http://www.90mh.org",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 261,
+      "name": "90漫画网",
+      "url": "http://www.90mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 262,
+      "name": "X18漫画📱⛅",
+      "url": "https://m.x18mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 263,
+      "name": "99comic📶",
+      "url": "https://www.99comic.co",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 264,
+      "name": "腐漫画⛅",
+      "url": "http://mh.fmhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 265,
+      "name": "僵尸王漫画💡",
+      "url": "http://www.jsw8.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 266,
+      "name": "99770漫画",
+      "url": "http://99770.hhxxee.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 267,
+      "name": "漫画联合国🌐",
+      "url": "https://www.comicun.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 268,
+      "name": "掌阅漫画💰",
+      "url": "http://cm233.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 269,
+      "name": "山立漫画🌐",
+      "url": "https://www.setnmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 270,
+      "name": "布卡漫画💰",
+      "url": "http://www.buka.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 271,
+      "name": "親漫畫💡",
+      "url": "https://www.qinmanga.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 272,
+      "name": "mangahere.us™🇬🇧",
+      "url": "http://mangahere.us",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 273,
+      "name": "漫画码📱",
+      "url": "https://www.manhuama.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 274,
+      "name": "258漫画网⛅💡",
+      "url": "https://www.wnixk.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 275,
+      "name": "正规漫画💡",
+      "url": "http://mh-zg.7qh.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 276,
+      "name": "彩色漫画❕🌐",
+      "url": "https://www.migumh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 277,
+      "name": "SVIP漫画💡",
+      "url": "https://www.404mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 278,
+      "name": "可乐漫画🌐💡",
+      "url": "https://www.kelemh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 279,
+      "name": "cc漫画网",
+      "url": "http://www.c46d.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 280,
+      "name": "滴滴漫画⛅",
+      "url": "https://www.nfydd.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 281,
+      "name": "漫漫看漫画网📱💡",
+      "url": "https://m.manmankan.cc/api",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 282,
+      "name": "漫畫櫃",
+      "url": "https://tw.manhuagui.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 283,
+      "name": "美女漫画📱",
+      "url": "http://nv.mamamh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 284,
+      "name": "美女漫画📱",
+      "url": "http://mm.shazi8.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 285,
+      "name": "CC漫画12",
+      "url": "http://www.ccmh12.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 286,
+      "name": "扑飞漫画📱",
+      "url": "http://m.pufei8.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 287,
+      "name": "520漫画网⛅",
+      "url": "https://m.niu07.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 288,
+      "name": "90漫画📱📶",
+      "url": "http://wap.90mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 289,
+      "name": "90漫画📱",
+      "url": "http://m.90mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 291,
+      "name": "漫畫寶🌐💡",
+      "url": "https://www.magabao.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 292,
+      "name": "漫畫寶💡",
+      "url": "https://www.magagui.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 293,
+      "name": "哔咔漫画",
+      "url": "https://www.buffacg.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 294,
+      "name": "哔咔漫画",
+      "url": "https://www.lu851.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 295,
+      "name": "哔咔漫画",
+      "url": "https://www.lu85.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 296,
+      "name": "动漫之家v3🅰",
+      "url": "https://v3api.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 297,
+      "name": "艾米漫画",
+      "url": "https://www.aimimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 298,
+      "name": "滴滴漫画📱⛅",
+      "url": "http://m.nfydd.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 299,
+      "name": "特漫网1",
+      "url": "https://www.78te.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 300,
+      "name": "飞雪漫画",
+      "url": "https://www.feixuemh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 301,
+      "name": "CC漫画网13",
+      "url": "http://www.ccmh13.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 302,
+      "name": "98漫画📱💡",
+      "url": "http://mh.lizitv.icu",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 303,
+      "name": "動漫花園🌐",
+      "url": "http://share.dmhy.org",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 304,
+      "name": "特漫网",
+      "url": "https://www.44te.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 305,
+      "name": "特漫网📱",
+      "url": "https://38te.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 306,
+      "name": "爱飒漫画📱",
+      "url": "https://m.isamanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 307,
+      "name": "漫外音",
+      "url": "http://m.manwaiyin.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 308,
+      "name": "黑白漫话📱",
+      "url": "http://m.heibaimanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 309,
+      "name": "好通漫™📱",
+      "url": "http://m.haotoon.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 310,
+      "name": "汗汗漫画📱📶",
+      "url": "http://ssoonn.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 311,
+      "name": "漫番漫画🅰💰",
+      "url": "https://codetest.myfcomic.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 312,
+      "name": "漫漫看漫画网📱",
+      "url": "https://m.manmankan.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 313,
+      "name": "71漫画",
+      "url": "http://www.71pn.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 314,
+      "name": "360漫画📱⛅",
+      "url": "https://m.100fanwo.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 315,
+      "name": "Boom漫画₂ 🅰💰",
+      "url": "http://sdk.boommanga.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 316,
+      "name": "无限动漫🅰",
+      "url": "https://comic.dreamsinfo.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 317,
+      "name": "TVBS漫画💡",
+      "url": "https://www.tvbsmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 318,
+      "name": "土豪漫画网📱",
+      "url": "https://m.tuhao456.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 319,
+      "name": "梦游漫画📱🌐",
+      "url": "https://www.mymhh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 320,
+      "name": "522漫画⛅",
+      "url": "http://www.love127.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 321,
+      "name": "漫画人💰",
+      "url": "http://www.manhuaren.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 322,
+      "name": "动漫狂🌐💡",
+      "url": "https://www.cartoonmad.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 323,
+      "name": "1359漫画📱💡",
+      "url": "https://m.bdido.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 324,
+      "name": "1359漫画📱💡",
+      "url": "https://m.1359mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 325,
+      "name": "爱漫画📱💡",
+      "url": "https://m.imanhua.in",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 326,
+      "name": "爱漫画📱💡",
+      "url": "http://mh.2manhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 327,
+      "name": "布卡漫画📱💰",
+      "url": "http://m.buka.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 328,
+      "name": "漫画淘",
+      "url": "https://www.manhuatao.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 329,
+      "name": "神漫画",
+      "url": "https://www.taomanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 330,
+      "name": "i尚漫",
+      "url": "http://3g.ishangman.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 331,
+      "name": "汤圆漫画™",
+      "url": "http://manhua.itangyuan.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 332,
+      "name": "腐漫画 📶",
+      "url": "http://www.fmhuaaa.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 333,
+      "name": "哈哈漫画🌐",
+      "url": "http://www.hahamh.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 334,
+      "name": "爱漫画📱",
+      "url": "http://mdkjdsfldslkfjknsghsjjshhjahgshhisjbsgygghw.zs520ds.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 335,
+      "name": "木马漫画📱",
+      "url": "https://mumumh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 336,
+      "name": "木马漫画📱",
+      "url": "https://muamh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 337,
+      "name": "369漫画📱",
+      "url": "https://m.369manhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 338,
+      "name": "369漫画📱",
+      "url": "https://m.nxueli.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 339,
+      "name": "下拉漫画网",
+      "url": "https://www.xiala5.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 340,
+      "name": "咚漫",
+      "url": "https://www.dongmanmanhua.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 341,
+      "name": "YYLS漫画",
+      "url": "http://8comic.se",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 342,
+      "name": "奇漫屋📱",
+      "url": "http://m.6manhua6.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 343,
+      "name": "奇漫屋₁📱",
+      "url": "http://m.qiman6.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 344,
+      "name": "奇漫屋₁📱",
+      "url": "http://m.qiman58.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 345,
+      "name": "爱优漫-M",
+      "url": "https://m.iyouman.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 346,
+      "name": "爱优漫📱",
+      "url": "https://m.kaimanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 347,
+      "name": "666漫画™📱⛅💡",
+      "url": "http://m.1dyf.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 348,
+      "name": "777漫画网™📱⛅💡",
+      "url": "http://m.777mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 349,
+      "name": "貓爪漫画💰❗",
+      "url": "http://cartoon-novel.jishusaice.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 350,
+      "name": "漫画1234💡",
+      "url": "https://www.mh1234.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 351,
+      "name": "波阅漫画📱",
+      "url": "https://m.bymanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 352,
+      "name": "57漫画📱",
+      "url": "http://m.wuqimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 353,
+      "name": "动漫之家v3₁🅰",
+      "url": "https://www.v3api.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 354,
+      "name": "狂人漫画📱",
+      "url": "https://m.krmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 355,
+      "name": "优娱酷",
+      "url": "https://www.uyuku.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 356,
+      "name": "258漫画网📱⛅",
+      "url": "https://m.wnixk.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 357,
+      "name": "快看漫画🅰💰",
+      "url": "https://api.kkmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 358,
+      "name": "靠谱网",
+      "url": "https://www.nadu8.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 359,
+      "name": "漫画台™🅰",
+      "url": "http://getcomicinfo-globalapi.yyhao.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 360,
+      "name": "知音漫客🅰",
+      "url": "https://api.zymk.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 361,
+      "name": "爱优漫🅰",
+      "url": "https://getconfig-globalapi.yyhao.com:443",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 362,
+      "name": "漫漫漫画📱💰",
+      "url": "https://m.manmanapp.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 363,
+      "name": "动漫之家s₂🅰",
+      "url": "https://sacg.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 364,
+      "name": "动漫之家v2🅰",
+      "url": "http://v2.api.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 365,
+      "name": "动漫之家M₂📱",
+      "url": "https://m.dmzj.com/info",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 366,
+      "name": "爱飞漫画📱💡",
+      "url": "https://m.2feimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 367,
+      "name": "飞漫画📱",
+      "url": "https://m.feimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 368,
+      "name": "KissAway",
+      "url": "https://kissaway.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 369,
+      "name": "MangaHato🇬🇧",
+      "url": "https://mangahato.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 371,
+      "name": "一直看™",
+      "url": "https://www.yizhikan.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 372,
+      "name": "COMICO™💰",
+      "url": "http://www.comico.com.tw",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 373,
+      "name": "黑鼠吧",
+      "url": "http://www.heishuba.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 374,
+      "name": "吹雪漫画💡",
+      "url": "http://www.chuixue.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 375,
+      "name": "一直看💰",
+      "url": "https://www.yizhikan.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 376,
+      "name": "豆腐🅰",
+      "url": "http://imgold2.doufu.la",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 377,
+      "name": "动漫戏说📶",
+      "url": "https://comic.acgn.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 378,
+      "name": "有妖气📱💰",
+      "url": "http://m.u17.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 379,
+      "name": "733动漫⛅",
+      "url": "https://www.733.so",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 380,
+      "name": "二次元动漫",
+      "url": "http://www.2animx.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 381,
+      "name": "LoveHeaven🇬🇧",
+      "url": "https://loveheaven.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 382,
+      "name": "看漫画啦📱",
+      "url": "https://kanmanhuala.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 383,
+      "name": "木木悦读",
+      "url": "https://www.lzfootball.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 384,
+      "name": "新新漫画₂",
+      "url": "https://www.77mh.xyz",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 385,
+      "name": "新新漫画₂",
+      "url": "http://www.177mh.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 386,
+      "name": "新新漫画₁🇯🇵",
+      "url": "https://www.77mh.in",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 387,
+      "name": "新新漫画₁",
+      "url": "https://www.77mh.nl",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 388,
+      "name": "新新漫画₁",
+      "url": "https://www.177mh.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 389,
+      "name": "看国漫💡",
+      "url": "https://www.remenmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 390,
+      "name": "漫符号",
+      "url": "https://manfh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 391,
+      "name": "古风漫画",
+      "url": "https://www.gufengmh8.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 392,
+      "name": "天天爱动漫",
+      "url": "http://www.ttadm.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 393,
+      "name": "土豆漫画网",
+      "url": "https://www.xm124.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 394,
+      "name": "X18漫画⛅",
+      "url": "https://www.x18mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 395,
+      "name": "118漫画⛅",
+      "url": "http://www.ccshwy.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 396,
+      "name": "乙女漫画⛅",
+      "url": "https://www.nokiacn.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 397,
+      "name": "极速漫画💰",
+      "url": "http://www.1kkk.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 398,
+      "name": "掌阅漫画™📱💰",
+      "url": "http://m.cm233.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 399,
+      "name": "有妖气🅰💰",
+      "url": "http://app.u17.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 400,
+      "name": "鼠绘漫画❕",
+      "url": "https://www.ishuhui.com/comics",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 401,
+      "name": "九九漫画网❕",
+      "url": "http://www.99mh1.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 402,
+      "name": "秀漫画🌐",
+      "url": "http://www.xiudm.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 404,
+      "name": "风之动漫",
+      "url": "https://manhua.fffdm.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 405,
+      "name": "风之动漫❕🇯🇵",
+      "url": "https://manhua.fzdm.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 406,
+      "name": "国漫acgg₁📱❕💡",
+      "url": "http://m.comic.oacg.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 407,
+      "name": "韩漫窝",
+      "url": "http://www.hanmanwo.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 408,
+      "name": "大古漫画❕",
+      "url": "https://www.dagumanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 409,
+      "name": "日更计划❕",
+      "url": "http://www.rigengjihua.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 410,
+      "name": "动漫啦💡",
+      "url": "http://www.dongman.la",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 411,
+      "name": "秀十八漫画📱⛅",
+      "url": "https://mip.xiushiba.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 412,
+      "name": "彼阅漫画",
+      "url": "https://www.bymanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 413,
+      "name": "漫漫看漫画网",
+      "url": "https://www.manmankan.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 414,
+      "name": "草蜢漫画📶💡",
+      "url": "http://www.caomeng.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 415,
+      "name": "暴走漫画💡",
+      "url": "http://baozoumanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 416,
+      "name": "动漫屋",
+      "url": "https://m.dm5.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 417,
+      "name": "动漫屋📱💰",
+      "url": "http://m.dm5.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 418,
+      "name": "韩国漫画网",
+      "url": "https://www.roumh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 419,
+      "name": "奴奴漫画",
+      "url": "https://www.2nunu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 420,
+      "name": "汗汗漫画📱📶",
+      "url": "http://aaooss.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 421,
+      "name": "一直看🅰",
+      "url": "https://otherapi.yizhikan.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 422,
+      "name": "动漫在线📱💡",
+      "url": "http://m.dmzx.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 423,
+      "name": "178漫画⛅",
+      "url": "http://178mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 424,
+      "name": "我要去漫画⛅",
+      "url": "http://www.517manhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 425,
+      "name": "古古漫画⛅",
+      "url": "http://www.gugumh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 426,
+      "name": "98漫画™⛅",
+      "url": "http://www.98mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 427,
+      "name": "漫画吧⛅",
+      "url": "http://www.manhuaba.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 428,
+      "name": "包子漫画漫（仅发现）",
+      "url": "https://cn.baozimh.org",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 429,
+      "name": "8comic💡",
+      "url": "http://comicvip.com:88",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 430,
+      "name": "漫漫漫画💰",
+      "url": "https://www.manmanapp.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 431,
+      "name": "一直看 🅰💰",
+      "url": "https://yzkapi.yizhikan.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 432,
+      "name": "大魔兔",
+      "url": "http://www.damotu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 433,
+      "name": "kuku动漫",
+      "url": "http://wap.ikukudm.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 434,
+      "name": "KuKu动漫📱",
+      "url": "https://wap.kukudm.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 435,
+      "name": "漫画天堂",
+      "url": "http://www.manhuatt.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 436,
+      "name": "72漫画网⛅",
+      "url": "http://www.72qier.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 437,
+      "name": "呆哥哥™⛅",
+      "url": "https://www.daigege.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 438,
+      "name": "星辰漫画📱",
+      "url": "http://m.xcmh.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 439,
+      "name": "动漫星空",
+      "url": "http://acg.gamersky.com/manhua",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 440,
+      "name": "动漫之家M₃📱",
+      "url": "https://m.dmzj.com/search",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 441,
+      "name": "动漫之家s₃🅰",
+      "url": "https://sacg.dmzj.com/mh",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 442,
+      "name": "爱漫画网📱⛅💡",
+      "url": "http://m.33am.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 443,
+      "name": "新漫画",
+      "url": "https://xapi.xinmanhua.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 444,
+      "name": "96漫画™📱⛅",
+      "url": "http://m2.96mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 445,
+      "name": "jpm1234",
+      "url": "http://www.jpm1234.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 446,
+      "name": "二九漫画™⛅",
+      "url": "http://www.29manhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 447,
+      "name": "爱奇艺漫画💰",
+      "url": "https://www.iqiyi.com/manhua",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 448,
+      "name": "看漫畫",
+      "url": "https://www.k886.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 449,
+      "name": "9库漫画",
+      "url": "http://www.9kum.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 450,
+      "name": "热辣漫画测试",
+      "url": "https://www.manga2022.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 452,
+      "name": "六漫画📱",
+      "url": "http://m.6mh7.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 453,
+      "name": "猎奇漫画™❕ 🇰🇷",
+      "url": "https://www.lieqiman.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 454,
+      "name": "乙女漫画📱⛅💡",
+      "url": "https://m.yinvmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 455,
+      "name": "飞卢漫画",
+      "url": "https://mh.faloo.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 456,
+      "name": "哦漫画",
+      "url": "http://www.omanhua.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 457,
+      "name": "1359漫画💡",
+      "url": "https://www.bdido.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 458,
+      "name": "1359漫画💡",
+      "url": "https://mh1359.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 459,
+      "name": "365漫画📱⛅",
+      "url": "http://m.iqg365.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 460,
+      "name": "Boom漫画📱",
+      "url": "https://m.boommanga.com/cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 461,
+      "name": "咕咕漫画™🅰💰",
+      "url": "http://api-app.maimengjun.com:80",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 462,
+      "name": "受漫画📱⛅",
+      "url": "http://m.shoumanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 463,
+      "name": "海猫吧",
+      "url": "http://www.haimaoba.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 464,
+      "name": "漫本💡",
+      "url": "http://www.manben.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 465,
+      "name": "九九漫画📶",
+      "url": "http://99.hhxxee.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 466,
+      "name": "isekaiscan™💡🇬🇧",
+      "url": "http://isekaiscan.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 467,
+      "name": "咚漫📱",
+      "url": "https://m.dongmanmanhua.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 468,
+      "name": "塔多漫画📱",
+      "url": "http://m.taduo.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 469,
+      "name": "漫画村🌐🇯🇵",
+      "url": "https://mangamura.club",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 470,
+      "name": "非凡漫画网",
+      "url": "http://www.90ff.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 471,
+      "name": "漫画楼",
+      "url": "https://www.manhualou.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 472,
+      "name": "鬼萝莉漫画💡",
+      "url": "http://www.gllmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 473,
+      "name": "可可漫画™🌐",
+      "url": "http://coco.hhxxee.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 474,
+      "name": "微博动漫💰",
+      "url": "http://apiwap.vcomic.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 475,
+      "name": "微博动漫💰",
+      "url": "http://manhua.weibo.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 476,
+      "name": "98漫画网",
+      "url": "https://www.98comic.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 477,
+      "name": "汗汗酷漫📶",
+      "url": "http://www.hhimm.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 478,
+      "name": "虎虎漫画📶",
+      "url": "http://www.huhumh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 479,
+      "name": "一拳漫画📶",
+      "url": "http://www.1manhua.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 480,
+      "name": "40漫画",
+      "url": "https://www.40manhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 481,
+      "name": "大角虫💰",
+      "url": "https://www.dajiaochongmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 482,
+      "name": "非常爱漫",
+      "url": "http://www.veryimapp.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 483,
+      "name": "漫画DB",
+      "url": "https://www.manhuadb.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 484,
+      "name": "漫画铺",
+      "url": "https://mip.manhuapu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 485,
+      "name": "漫阅媒💡",
+      "url": "http://comicberry.ga",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 486,
+      "name": "非常爱漫",
+      "url": "http://app.veryim.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 487,
+      "name": "非常爱漫",
+      "url": "http://wap.veryim.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 488,
+      "name": "非常爱漫📱",
+      "url": "http://m.veryim.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 489,
+      "name": "177漫画2🌐",
+      "url": "http://www.177pic.pw",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 490,
+      "name": "漫画全集 🅰💰",
+      "url": "http://manhua.qiyunet.top:28000",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 491,
+      "name": "MangaPark🇬🇧",
+      "url": "https://mangapark.org",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 492,
+      "name": "动漫之家s₁🅰",
+      "url": "http://s.acg.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 493,
+      "name": "动漫之家v1🅰",
+      "url": "http://api.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 494,
+      "name": "动漫之家v3₂™🅰",
+      "url": "http://v3api.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 495,
+      "name": "动漫之家₁📱",
+      "url": "http://m.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 496,
+      "name": "动漫之家₁📱",
+      "url": "http://m.idmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 497,
+      "name": "动漫之家M₁📱",
+      "url": "https://m.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 498,
+      "name": "酷爱漫画💡💰",
+      "url": "https://www.kuimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 499,
+      "name": "咪咕动漫📱💰",
+      "url": "http://m.migudm.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 500,
+      "name": "漫画皮",
+      "url": "https://www.manhuapi.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 501,
+      "name": "漫畫迷🌐💡",
+      "url": "http://www.150mov.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 502,
+      "name": "卡推漫画📱💡",
+      "url": "http://m.700mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 503,
+      "name": "飞飞漫画",
+      "url": "http://www.ffmhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 504,
+      "name": "HiComic📱💡",
+      "url": "https://m.hicomic.net/h5",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 505,
+      "name": "漫客栈",
+      "url": "https://www.mkzhan.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 506,
+      "name": "漫画粉",
+      "url": "https://www.manhuafen.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 507,
+      "name": "GMANHUA",
+      "url": "http://www.gmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 508,
+      "name": "倾城漫画",
+      "url": "https://www.mhba123.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 509,
+      "name": "漫潮漫画网📱⛅",
+      "url": "http://m.manchao.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 510,
+      "name": "动漫之家w",
+      "url": "https://www.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 511,
+      "name": "动漫之家m",
+      "url": "https://manhua.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 512,
+      "name": "海贼小站",
+      "url": "https://one-piece.cn/comic",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 513,
+      "name": "国漫acgg₂🅰",
+      "url": "http://api.comicq.oacg.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 514,
+      "name": "漫画台🅰",
+      "url": "https://getconfig-globalapi.yyhao.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 515,
+      "name": "一本漫画-A",
+      "url": "https://www.yibenmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 516,
+      "name": "一本漫画🅰",
+      "url": "https://app.yibenmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 517,
+      "name": "漫画大全📱",
+      "url": "https://m.3li.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 518,
+      "name": "ACG456™📱",
+      "url": "http://m.acg456.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 519,
+      "name": "ACG456™📱",
+      "url": "http://www.acgxmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 520,
+      "name": "漫画台📱",
+      "url": "https://m.manhuatai.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 521,
+      "name": "漫画吧📱⛅",
+      "url": "https://m.mhba.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 522,
+      "name": "爱看漫画网📱⛅📶",
+      "url": "http://m.65dm.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 523,
+      "name": "白龙君漫画📱⛅",
+      "url": "http://m.bailongjun.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 524,
+      "name": "兔兔漫画网📱⛅",
+      "url": "http://m.tutumanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 525,
+      "name": "友绘漫画网📱⛅",
+      "url": "http://m.xzcstjx.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 526,
+      "name": "友绘漫画网📱⛅",
+      "url": "http://m.seeym.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 527,
+      "name": "一漫网📱⛅",
+      "url": "http://m.bx117.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 528,
+      "name": "看漫画📱",
+      "url": "https://m.kanman.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 529,
+      "name": "漫画160⛅",
+      "url": "https://www.mh160.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 530,
+      "name": "漫画160",
+      "url": "https://m.mh160.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 531,
+      "name": "漫画160📱⛅",
+      "url": "https://m.mh160.co",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 532,
+      "name": "热门漫画📱",
+      "url": "http://m.remenmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 533,
+      "name": "土豪漫画📱",
+      "url": "https://m.toho123.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 534,
+      "name": "九啦啦漫画",
+      "url": "http://manhua.9lala.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 535,
+      "name": "幽客社📱❕📶",
+      "url": "http://m.yookes.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 536,
+      "name": "MOXI动漫(8本)™❕",
+      "url": "http://www.moxidongman.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 537,
+      "name": "360漫画💡",
+      "url": "https://www.100fanwo.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 538,
+      "name": "六漫画️💡",
+      "url": "http://www.6mh67.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 539,
+      "name": "六漫画️",
+      "url": "http://www.sixmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 540,
+      "name": "六漫画",
+      "url": "http://www.sixmh6.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 541,
+      "name": "六漫画",
+      "url": "http://www.6mh7.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 542,
+      "name": "六漫画",
+      "url": "http://www.6mh9.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 543,
+      "name": "漫画殿📱⛅",
+      "url": "https://m.manhuadian.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 544,
+      "name": "🍅大灰狼融合2.0",
+      "url": "https://20.langge.tk",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 560,
+      "name": "myreadingmanga™🌐📶💡🇬🇧",
+      "url": "https://myreadingmanga.info",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 561,
+      "name": "芝士豪八动漫",
+      "url": "https://manhua.zsh8.com/page",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 572,
+      "name": "一个漫画",
+      "url": "https://www.amcomic.com",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 573,
+      "name": "消防网lzq",
+      "url": "https://gf.1190119.com",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 574,
+      "name": "☁️ 夸克云盘",
+      "url": "https://pan.quark.cn",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 575,
+      "name": "御宅屋",
+      "url": "https://blnovelhub.com",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 576,
+      "name": "📱无敌漫画",
+      "url": "https://mh.55dmh.com##旅途",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 577,
+      "name": "⌨绅士漫画(htmanga9)🔞",
+      "url": "https://www.htmanga9.top##旅途",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 578,
+      "name": "⌨绅士漫画(htmanga9)🔞",
+      "url": "https://www.htmanga9.top/##旅途",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 579,
+      "name": "刘备漫库",
+      "url": "https://wwxo.lanzouf.com/iIBPX0txk8yf",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 581,
+      "name": "色色漫画📱",
+      "url": "https://www.sesemanhua.top",
+      "reason": "incomplete:ruleSearchList,ruleSearchName,ruleChapterList,ruleContentUrl,ruleBookContent"
+    },
+    {
+      "index": 582,
+      "name": "酷漫屋",
+      "url": "http://www.kumw8.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 583,
+      "name": "酷漫屋📱",
+      "url": "http://m.kumw8.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 588,
+      "name": "MMKK🅿",
+      "url": "https://www.mmkk.me",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 589,
+      "name": "唯美女生🅿",
+      "url": "https://www.vmgirls.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 590,
+      "name": "爱套图🅿💡",
+      "url": "https://www.aitaotu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 591,
+      "name": "CC漫画网m16",
+      "url": "http://www.ccmh16.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 592,
+      "name": "干货集中营图库🅿❕",
+      "url": "https://gank.io",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 593,
+      "name": "搜狗图片🅿💡",
+      "url": "http://pic.sogou.com/pics/channel/getAllRecomPicByTag.jsp?category=美女&tag=全部&len=20&start=0",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 594,
+      "name": "萌妹子网🅿",
+      "url": "https://mmz.moe",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 595,
+      "name": "非麻瓜漫画💡",
+      "url": "https://www.fmgmh2.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 596,
+      "name": "百年漫画📱",
+      "url": "https://m.bnman.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 597,
+      "name": "漫画哥📱",
+      "url": "https://m.manhuag.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 598,
+      "name": "36漫画",
+      "url": "https://www.36mh.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 599,
+      "name": "36漫画网",
+      "url": "http://www.xazhpm.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 600,
+      "name": "92字幕💡",
+      "url": "https://92pu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 601,
+      "name": "憨憨的漫画📱",
+      "url": "http://m.hhdmh.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 602,
+      "name": "258漫画网📱⛅",
+      "url": "https://mh.5fenxi.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 603,
+      "name": "仙漫网💡",
+      "url": "https://www.xianman123.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 604,
+      "name": "追追漫画📱💰",
+      "url": "http://zz.ilikemanga.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 605,
+      "name": "古风漫画网📱💡",
+      "url": "https://m.gufengmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 606,
+      "name": "啵乐腐❤️‍🔥",
+      "url": "http://www.mxqf.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 607,
+      "name": "vinload🇬🇧",
+      "url": "https://vinload.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 608,
+      "name": "我喵漫画💡",
+      "url": "http://www.mymmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 609,
+      "name": "漫呗袋💡",
+      "url": "http://www.manbeidai.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 610,
+      "name": "白熊君💡",
+      "url": "http://www.bxjmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 611,
+      "name": "G站漫画",
+      "url": "https://cn.godamanga.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 612,
+      "name": "ACG和谐漫画📱🍙",
+      "url": "https://acgz.lianaimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 613,
+      "name": "酷漫屋📱",
+      "url": "http://m.kumw7.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 614,
+      "name": "vomic漫画🅰",
+      "url": "http://www.iewoai.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 615,
+      "name": "新新漫画₃💡",
+      "url": "https://www.jinzandp.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 616,
+      "name": "必应壁纸🅿❕",
+      "url": "http://lab.mkblog.cn/wallpaper",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 617,
+      "name": "有动漫",
+      "url": "https://www.udm123.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 618,
+      "name": "啵乐❤️‍🔥",
+      "url": "https://mybl.xyz",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 619,
+      "name": "酷漫屋",
+      "url": "http://www.kumw9.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 620,
+      "name": "酷漫屋-M",
+      "url": "http://m.kumw9.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 621,
+      "name": "都市漫画-M",
+      "url": "https://m.guofengmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 622,
+      "name": "粉丝漫画-A",
+      "url": "https://api.guofengmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 623,
+      "name": "ZERO搬运网-M",
+      "url": "http://www.zerobyw5090.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 624,
+      "name": "快岸漫画📱💡",
+      "url": "https://www.kanbook.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 625,
+      "name": "优美图库壁纸🅿❕💡",
+      "url": "http://www.umei.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 626,
+      "name": "天极图片🅿",
+      "url": "http://pic.yesky.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 627,
+      "name": "美桌网🅿❕",
+      "url": "http://www.win4000.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 628,
+      "name": "KumaScans🇬🇧",
+      "url": "https://kumascans.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 629,
+      "name": "2comic📱🌐💡",
+      "url": "https://m.twobili.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 630,
+      "name": "hachimanga",
+      "url": "https://hachimanga.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 631,
+      "name": "啵乐",
+      "url": "https://boye.xyz",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 632,
+      "name": "一耽女孩🅰❤️‍🔥",
+      "url": "https://dans.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 633,
+      "name": "多多漫画-A",
+      "url": "https://api.guoguomh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 634,
+      "name": "酷漫屋",
+      "url": "http://www.kumwu1.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 635,
+      "name": "酷漫屋-M",
+      "url": "http://m.kumwu1.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 636,
+      "name": "WallpaperUP🅿",
+      "url": "https://www.wallpaperup.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 637,
+      "name": "大古漫画📱",
+      "url": "https://m.dgmh123.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 638,
+      "name": "57漫画",
+      "url": "http://www.wuqimh.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 639,
+      "name": "奇热漫画🅰💰",
+      "url": "https://api.qiremanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 640,
+      "name": "糖心漫画💡💰",
+      "url": "http://tangxin666.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 641,
+      "name": "漫神💡",
+      "url": "https://mhkami.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 642,
+      "name": "奇妙漫画",
+      "url": "https://www.qimiaomanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 643,
+      "name": "百漫谷",
+      "url": "https://www.darpou.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 644,
+      "name": "付梓漫画",
+      "url": "https://www.w83.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 645,
+      "name": "mh1234",
+      "url": "https://mh234.top",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 646,
+      "name": "酷漫屋-M",
+      "url": "http://m.kumwu2.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 647,
+      "name": "喵上漫画",
+      "url": "https://www.miaoshangmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 648,
+      "name": "漫神",
+      "url": "https://m.mhkami.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 649,
+      "name": "cocomanga",
+      "url": "https://cocomanga.xyz",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 651,
+      "name": "vomic漫画",
+      "url": "http://www.vomicmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 652,
+      "name": "8comic-A",
+      "url": "https://m.comicbus.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 659,
+      "name": "大古漫画-M",
+      "url": "https://www.dgmh123.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 660,
+      "name": "安卓壁纸🅿💡",
+      "url": "http://service.picasso.adesk.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 661,
+      "name": "13漫画网📱",
+      "url": "https://m.w13k.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 662,
+      "name": "522漫画📱",
+      "url": "http://m.522manhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 663,
+      "name": "360壁纸🅿💡",
+      "url": "http://wallpaper.apc.360.cn/index.php",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 664,
+      "name": "小鸟壁纸🅿💡",
+      "url": "http://wallpaper.apc.360.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 665,
+      "name": "萌图社🅿",
+      "url": "https://moetu.club",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 666,
+      "name": "绝对领域🅿",
+      "url": "http://www.jdlingyu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 667,
+      "name": "丽图漫画",
+      "url": "https://litu100.xyz",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 668,
+      "name": "优酷漫画📱💡",
+      "url": "http://wap.ykmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 669,
+      "name": "动漫之家M₂",
+      "url": "https://api.m.idmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 670,
+      "name": "动漫之家S₁",
+      "url": "http://sacg.dmzj.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 672,
+      "name": "古风漫画",
+      "url": "https://www.gufengmh9.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 673,
+      "name": "果果漫画",
+      "url": "https://m.guoguomh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 674,
+      "name": "92漫画-M",
+      "url": "http://m.92mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 675,
+      "name": "日漫之家",
+      "url": "https://rimanzhijia.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 676,
+      "name": "奇漫屋₁",
+      "url": "http://m.qmanwu2.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 677,
+      "name": "滴答漫画-M",
+      "url": "https://www.didamh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 678,
+      "name": "一耽女孩-A",
+      "url": "https://yidan.one",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 683,
+      "name": "仙漫网",
+      "url": "https://www.gaonaojin.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 684,
+      "name": "92漫画",
+      "url": "http://www.92mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 685,
+      "name": "拷贝漫画",
+      "url": "https://www.mangacopy.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 686,
+      "name": "神漫画-M",
+      "url": "https://m.taomanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 688,
+      "name": "龙王传说网",
+      "url": "https://lw.131453.xyz",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 691,
+      "name": "漫画人📱",
+      "url": "https://m.manhuaren.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 694,
+      "name": "前未漫画📱",
+      "url": "https://m.qianwee.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 699,
+      "name": "999漫画📱",
+      "url": "https://m.999comics.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 705,
+      "name": "733漫画📱💡",
+      "url": "http://m.733mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 707,
+      "name": "SVIP漫画2",
+      "url": "https://m.svipmh.com",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 708,
+      "name": "开心漫画",
+      "url": "http://www.kxkmh.com",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 710,
+      "name": "漫画粉📱",
+      "url": "https://m.manhuafen.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 712,
+      "name": "来漫画⛅",
+      "url": "https://www.laimanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 713,
+      "name": "读一读 org",
+      "url": "http://du1du.org-By Dark",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 714,
+      "name": "coco漫画",
+      "url": "https://www.cocomanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 715,
+      "name": "最漫画📱",
+      "url": "https://m.zuimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 718,
+      "name": "可米酷",
+      "url": "https://comicool.cn",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 719,
+      "name": "漫画love₁⛅",
+      "url": "http://www.php06.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 720,
+      "name": "优酷漫画📱",
+      "url": "https://m.ykmh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 721,
+      "name": "Mangabz🌐🇯🇵",
+      "url": "http://mangabz.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 722,
+      "name": "凤凰动漫™",
+      "url": "https://dm.ifeng.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 723,
+      "name": "36漫画",
+      "url": "https://www.36mh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 726,
+      "name": "MangaBat",
+      "url": "https://m.mangabat.com/m",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 727,
+      "name": "七七漫画™⛅",
+      "url": "http://www.77manhua.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 728,
+      "name": "Qimage",
+      "url": "https://www.qinimg.top",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 729,
+      "name": "奇妙漫画",
+      "url": "https://www.qimiaomh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 731,
+      "name": "漫画(NO)™🅰",
+      "url": "http://api.cookacg.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 734,
+      "name": "CC漫画网15",
+      "url": "http://www.ccdm15.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 735,
+      "name": "龙王传说网❕",
+      "url": "https://www.longwangchuanshuo.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 740,
+      "name": "酷漫屋",
+      "url": "http://www.kuman57.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 741,
+      "name": "憨憨的漫画📱",
+      "url": "http://m.hanhande.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 745,
+      "name": "漫画柜",
+      "url": "https://www.manhuagui.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 746,
+      "name": "酷漫屋-自用",
+      "url": "http://kuman5.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 749,
+      "name": "43423漫画网",
+      "url": "https://www.43423.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 751,
+      "name": "兔兔府📱",
+      "url": "http://m.tutufu.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 752,
+      "name": "COCO漫画",
+      "url": "https://www.cocomanga.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 753,
+      "name": "领域仓库，请求大佬完善正文和发现",
+      "url": "https://hw.lyck.top",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 756,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywtx.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 757,
+      "name": "大古漫画📱",
+      "url": "https://m.dagumanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 758,
+      "name": "亲亲漫画",
+      "url": "http://api.acg.dg",
+      "reason": "incomplete:ruleChapterName"
+    },
+    {
+      "index": 759,
+      "name": "土豪漫画💡",
+      "url": "https://www.toho123.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 760,
+      "name": "酷漫屋-自用",
+      "url": "http://www.kuman5.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 761,
+      "name": "快看漫画💰",
+      "url": "https://www.kuaikanmanhua.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 762,
+      "name": "汉化吧",
+      "url": "http://www.hanhuaba.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 763,
+      "name": "漫画羊📱",
+      "url": "https://m.manhuayang.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 764,
+      "name": "ZERO搬运网",
+      "url": "http://zerobywtxt.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 765,
+      "name": "🔞朦胧动漫🔞",
+      "url": "https://www.qxx14.com",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 766,
+      "name": "酷漫屋-M",
+      "url": "http://m.kuman56.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 767,
+      "name": "177漫画🔞🌐（正文无法显示图片，哪位大大修改下）",
+      "url": "http://www.177pic.info",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 768,
+      "name": "ZERO搬运网",
+      "url": "http://www.zerobywtxt.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 771,
+      "name": "HanaScan🇬🇧",
+      "url": "https://batoscan.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 773,
+      "name": "🎨 日韩漫画",
+      "url": "https://m.rihanmh.cc",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 774,
+      "name": "Manganelo",
+      "url": "https://manganelo.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 775,
+      "name": "小白漫画📱💰",
+      "url": "https://www.xiaobaimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 776,
+      "name": "漫漫睇",
+      "url": "https://m.manmantai.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 777,
+      "name": "魔趣阁📱",
+      "url": "https://m.moquge.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 778,
+      "name": "biliplus❕💡🆔",
+      "url": "https://www.biliplus.com/manga",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 779,
+      "name": "看漫画",
+      "url": "https://kanbook.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 780,
+      "name": "来漫画",
+      "url": "https://www.laimanhua.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 782,
+      "name": "Mangabz🌐🇯🇵",
+      "url": "https://mangabz.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 783,
+      "name": "🎨 漫蛙",
+      "url": "https://manwa.space",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 784,
+      "name": "速漫库",
+      "url": "http://www.sumanku.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 785,
+      "name": "韩漫库",
+      "url": "https://se8.us",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 786,
+      "name": "拷贝漫画(海外)",
+      "url": "https://www.copymanga.site",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 788,
+      "name": "漫画1234",
+      "url": "https://www.ymh1234.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 792,
+      "name": "包子漫画₁",
+      "url": "https://cn.baozimh.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 794,
+      "name": "亲亲漫画-M",
+      "url": "https://m.acgqd.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 795,
+      "name": "漫画1234",
+      "url": "https://www.hmh1234.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 798,
+      "name": "拷贝漫画",
+      "url": "https://www.copymanga.tv",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 804,
+      "name": "亲亲漫画-M",
+      "url": "http://m.acgwd.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 807,
+      "name": "韩漫画",
+      "url": "https://www.colamanga.com",
+      "reason": "incomplete:ruleChapterList,ruleChapterName,ruleContentUrl,ruleBookContent"
+    },
+    {
+      "index": 809,
+      "name": "香香腐宅❤️‍🔥🌐",
+      "url": "https://boylove.cc",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 812,
+      "name": "韩漫画",
+      "url": "https://www.mhdao.xyz",
+      "reason": "incomplete:ruleChapterList,ruleChapterName,ruleContentUrl,ruleBookContent"
+    },
+    {
+      "index": 818,
+      "name": "酷看漫画",
+      "url": "https://www.kukk.net",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 820,
+      "name": "漫画皮",
+      "url": "http://m.amanhuapi.net",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 826,
+      "name": "🎨禁漫天堂[国内]",
+      "url": "https://jm18c-tdc.club",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 827,
+      "name": "🎨禁漫天堂[国际]",
+      "url": "https://18comic.ink",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 828,
+      "name": "🎨禁漫天堂[国内]",
+      "url": "https://18comic-hok.vip",
+      "reason": "no_search_url"
+    },
+    {
+      "index": 829,
+      "name": "神奇漫画",
+      "url": "https://sqmh.app",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 831,
+      "name": "Webtoon_us",
+      "url": "https://us.webtoons.com",
+      "reason": "encrypted_rule"
+    },
+    {
+      "index": 847,
+      "name": "九妖漫画-A",
+      "url": "https://mhapp.xyz/route.html",
+      "reason": "encrypted_rule"
+    }
+  ]
+}

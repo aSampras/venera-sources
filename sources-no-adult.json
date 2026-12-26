@@ -1,0 +1,891 @@
+[
+  {
+    "name": "巴卡漫画",
+    "key": "yck_baka3_me_7c6b24",
+    "version": "1.0.0",
+    "description": "https://baka3.me | 原规则 #3 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_baka3_me_7c6b24.js"
+  },
+  {
+    "name": "◯ YYDS",
+    "key": "yck_www_yydsmh_com_69c9a6",
+    "version": "1.0.0",
+    "description": "http://www.yydsmh.com | 原规则 #4 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_yydsmh_com_69c9a6.js"
+  },
+  {
+    "name": "◯ 拷贝漫画",
+    "key": "yck_api_mangacopy_com_f9ee79",
+    "version": "1.0.0",
+    "description": "https://api.mangacopy.com | 原规则 #5 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_api_mangacopy_com_f9ee79.js"
+  },
+  {
+    "name": "◯ G站",
+    "key": "yck_m_g_mh_org_18f192",
+    "version": "1.0.0",
+    "description": "https://m.g-mh.org | 原规则 #6 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_g_mh_org_18f192.js"
+  },
+  {
+    "name": "☄️ 野蛮漫画",
+    "key": "yck_yemancomic_com_2c23af",
+    "version": "1.0.0",
+    "description": "http://yemancomic.com | 原规则 #7 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_yemancomic_com_2c23af.js"
+  },
+  {
+    "name": "☄️ 最次元",
+    "key": "yck_www_zcymh_com_0296ef",
+    "version": "1.0.0",
+    "description": "http://www.zcymh.com | 原规则 #8 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_zcymh_com_0296ef.js"
+  },
+  {
+    "name": "61漫画",
+    "key": "yck_www_m7478_cn_fca454",
+    "version": "1.0.0",
+    "description": "https://www.m7478.cn | 原规则 #9 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_m7478_cn_fca454.js"
+  },
+  {
+    "name": "漫画1234",
+    "key": "yck_m_gmh1234_com_33f006",
+    "version": "1.0.0",
+    "description": "https://m.gmh1234.com | 原规则 #10 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_gmh1234_com_33f006.js"
+  },
+  {
+    "name": "野蛮漫画",
+    "key": "yck_mhbao_colacomic_com_f94793",
+    "version": "1.0.0",
+    "description": "http://mhbao.colacomic.com | 原规则 #11 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_mhbao_colacomic_com_f94793.js"
+  },
+  {
+    "name": "漫画皮",
+    "key": "yck_m_iimanhuapi_com_21ede2",
+    "version": "1.0.0",
+    "description": "https://m.iimanhuapi.com | 原规则 #25 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_iimanhuapi_com_21ede2.js"
+  },
+  {
+    "name": "七夕漫画📱💡",
+    "key": "yck_qiximh3_com_098b7a",
+    "version": "1.0.0",
+    "description": "http://qiximh3.com | 原规则 #28 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_qiximh3_com_098b7a.js"
+  },
+  {
+    "name": "多多漫画🅰",
+    "key": "yck_api_duoduomh_1a3_net_2bdf1e",
+    "version": "1.0.0",
+    "description": "https://api.duoduomh.1a3.net | 原规则 #35 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_api_duoduomh_1a3_net_2bdf1e.js"
+  },
+  {
+    "name": "18漫畫(国内可)",
+    "key": "yck_m_18mhx_com_53f57c",
+    "version": "1.0.0",
+    "description": "https://m.18mhx.com | 原规则 #41 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_18mhx_com_53f57c.js"
+  },
+  {
+    "name": "8色摄影",
+    "key": "yck_8se_me_cfaec8",
+    "version": "1.0.0",
+    "description": "https://8se.me | 原规则 #43 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_8se_me_cfaec8.js"
+  },
+  {
+    "name": "鳥鳥韓漫nnhanman5",
+    "key": "yck_nnhanman5_com_12c773",
+    "version": "1.0.0",
+    "description": "https://nnhanman5.com | 原规则 #47 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_nnhanman5_com_12c773.js"
+  },
+  {
+    "name": "包子漫画",
+    "key": "yck_baozimh_org_6e515a",
+    "version": "1.0.0",
+    "description": "https://baozimh.org | 原规则 #49 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_baozimh_org_6e515a.js"
+  },
+  {
+    "name": "18真人图集",
+    "key": "yck_18gallery_com_ad6470",
+    "version": "1.0.0",
+    "description": "https://18gallery.com | 原规则 #50 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_18gallery_com_ad6470.js"
+  },
+  {
+    "name": "MissKon图集",
+    "key": "yck_misskon_com_9f05b9",
+    "version": "1.0.0",
+    "description": "https://misskon.com | 原规则 #51 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_misskon_com_9f05b9.js"
+  },
+  {
+    "name": "Everia图集",
+    "key": "yck_everia_club_add126",
+    "version": "1.0.0",
+    "description": "https://everia.club | 原规则 #52 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_everia_club_add126.js"
+  },
+  {
+    "name": "Buondua图集",
+    "key": "yck_buondua_com_6d9ebf",
+    "version": "1.0.0",
+    "description": "https://buondua.com | 原规则 #53 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_buondua_com_6d9ebf.js"
+  },
+  {
+    "name": "魅影画廊",
+    "key": "yck_tk_myhl03_sbs_dc5111",
+    "version": "1.0.0",
+    "description": "https://tk.myhl03.sbs | 原规则 #54 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_tk_myhl03_sbs_dc5111.js"
+  },
+  {
+    "name": "中国人能飞",
+    "key": "yck_www_mh250_com_2d80f2",
+    "version": "1.0.0",
+    "description": "https://www.mh250.com | 原规则 #55 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_mh250_com_2d80f2.js"
+  },
+  {
+    "name": "鸟鸟韩漫·直连",
+    "key": "yck_nnhm95_com_5b45b6",
+    "version": "1.0.0",
+    "description": "https://nnhm95.com | 原规则 #56 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_nnhm95_com_5b45b6.js"
+  },
+  {
+    "name": "武芊漫画·直连",
+    "key": "yck_comic_mkzcdn_com_a4ef1a",
+    "version": "1.0.0",
+    "description": "https://comic.mkzcdn.com | 原规则 #57 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_comic_mkzcdn_com_a4ef1a.js"
+  },
+  {
+    "name": "4KHD 美图",
+    "key": "yck_www_4khd_com_46eafa",
+    "version": "1.0.0",
+    "description": "https://www.4khd.com | 原规则 #58 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_4khd_com_46eafa.js"
+  },
+  {
+    "name": "CosplayTele",
+    "key": "yck_cosplaytele_com_322d83",
+    "version": "1.0.0",
+    "description": "https://cosplaytele.com | 原规则 #59 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_cosplaytele_com_322d83.js"
+  },
+  {
+    "name": "紳士漫畫·国内直连",
+    "key": "yck_www_wn09_cfd_339c3a",
+    "version": "1.0.0",
+    "description": "https://www.wn09.cfd | 原规则 #60 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_wn09_cfd_339c3a.js"
+  },
+  {
+    "name": "神奇漫画",
+    "key": "yck_shenqimanhua_net_4a17bf",
+    "version": "1.0.0",
+    "description": "https://shenqimanhua.net | 原规则 #61 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_shenqimanhua_net_4a17bf.js"
+  },
+  {
+    "name": "歪歪漫画",
+    "key": "yck_waimanhua_com_f7a8a5",
+    "version": "1.0.0",
+    "description": "https://waimanhua.com | 原规则 #62 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_waimanhua_com_f7a8a5.js"
+  },
+  {
+    "name": "漫画1234",
+    "key": "yck_m_wmh1234_com_eece71",
+    "version": "1.0.0",
+    "description": "https://m.wmh1234.com | 原规则 #63 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_wmh1234_com_eece71.js"
+  },
+  {
+    "name": "直连韩漫网",
+    "key": "yck_ssmhw_com_ffd3db",
+    "version": "1.0.0",
+    "description": "https://ssmhw.com | 原规则 #64 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_ssmhw_com_ffd3db.js"
+  },
+  {
+    "name": "肉漫屋",
+    "key": "yck_rouman5_com_3c4c67",
+    "version": "1.0.0",
+    "description": "https://rouman5.com | 原规则 #65 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_rouman5_com_3c4c67.js"
+  },
+  {
+    "name": "看漫画",
+    "key": "yck_m_manhuagui_com_b573e9",
+    "version": "1.0.0",
+    "description": "https://m.manhuagui.com | 原规则 #68 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_manhuagui_com_b573e9.js"
+  },
+  {
+    "name": "波洞",
+    "key": "yck_ikmmh_com_cc09dd",
+    "version": "1.0.0",
+    "description": "http://ikmmh.com | 原规则 #102 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_ikmmh_com_cc09dd.js"
+  },
+  {
+    "name": "野蛮漫画📱📶💡",
+    "key": "yck_yemancomic_com_b4f916",
+    "version": "1.0.0",
+    "description": "https://yemancomic.com | 原规则 #112 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_yemancomic_com_b4f916.js"
+  },
+  {
+    "name": "welovemanga",
+    "key": "yck_welovemanga_one_fb270e",
+    "version": "1.0.0",
+    "description": "https://welovemanga.one | 原规则 #121 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_welovemanga_one_fb270e.js"
+  },
+  {
+    "name": "ZERO搬运网",
+    "key": "yck_www_zerobyw_top_a4018f",
+    "version": "1.0.0",
+    "description": "http://www.zerobyw.top | 原规则 #130 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_zerobyw_top_a4018f.js"
+  },
+  {
+    "name": "ZERO搬运网",
+    "key": "yck_www_zerobywps8_com_bde72e",
+    "version": "1.0.0",
+    "description": "http://www.zerobywps8.com | 原规则 #131 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_zerobywps8_com_bde72e.js"
+  },
+  {
+    "name": "ZERO搬运网",
+    "key": "yck_www_zerobywblac_com_89d4cc",
+    "version": "1.0.0",
+    "description": "http://www.zerobywblac.com | 原规则 #132 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_zerobywblac_com_89d4cc.js"
+  },
+  {
+    "name": "ZERO搬运网",
+    "key": "yck_www_zerobywgeat_com_14b535",
+    "version": "1.0.0",
+    "description": "http://www.zerobywgeat.com | 原规则 #133 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_zerobywgeat_com_14b535.js"
+  },
+  {
+    "name": "包子漫画cn",
+    "key": "yck_cn_webmota_com_9438ac",
+    "version": "1.0.0",
+    "description": "https://cn.webmota.com | 原规则 #180 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_cn_webmota_com_9438ac.js"
+  },
+  {
+    "name": "包子漫画cn",
+    "key": "yck_cn_czmanga_com_3dd6d4",
+    "version": "1.0.0",
+    "description": "https://cn.czmanga.com | 原规则 #181 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_cn_czmanga_com_3dd6d4.js"
+  },
+  {
+    "name": "包子漫画cn",
+    "key": "yck_cn_bzmanga_com_ffe7ed",
+    "version": "1.0.0",
+    "description": "https://cn.bzmanga.com | 原规则 #182 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_cn_bzmanga_com_ffe7ed.js"
+  },
+  {
+    "name": "ZERO搬运网",
+    "key": "yck_www_zerobywns_com_c5c3c6",
+    "version": "1.0.0",
+    "description": "http://www.zerobywns.com | 原规则 #205 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_zerobywns_com_c5c3c6.js"
+  },
+  {
+    "name": "仙漫网",
+    "key": "yck_m_gaonaojin_com_308f76",
+    "version": "1.0.0",
+    "description": "https://m.gaonaojin.com | 原规则 #216 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_gaonaojin_com_308f76.js"
+  },
+  {
+    "name": "韩漫家",
+    "key": "yck_www_xiximh_com_6a9507",
+    "version": "1.0.0",
+    "description": "https://www.xiximh.com | 原规则 #250 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_xiximh_com_6a9507.js"
+  },
+  {
+    "name": "90漫画📱📶",
+    "key": "yck_m_90mh_org_1175ef",
+    "version": "1.0.0",
+    "description": "http://m.90mh.org | 原规则 #290 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_90mh_org_1175ef.js"
+  },
+  {
+    "name": "Klmanga🇬🇧",
+    "key": "yck_klmanga_com_6f1001",
+    "version": "1.0.0",
+    "description": "https://klmanga.com | 原规则 #370 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_klmanga_com_6f1001.js"
+  },
+  {
+    "name": "漫画屋",
+    "key": "yck_www_mhua5_com_29bf37",
+    "version": "1.0.0",
+    "description": "https://www.mhua5.com | 原规则 #403 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_mhua5_com_29bf37.js"
+  },
+  {
+    "name": "漫畫狗",
+    "key": "yck_dogemanga_com_ffb951",
+    "version": "1.0.0",
+    "description": "https://dogemanga.com | 原规则 #451 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_dogemanga_com_ffb951.js"
+  },
+  {
+    "name": "漫画857",
+    "key": "yck_www_mh857_cn_183b37",
+    "version": "1.0.0",
+    "description": "http://www.mh857.cn | 原规则 #545 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_mh857_cn_183b37.js"
+  },
+  {
+    "name": "九妖漫画👙",
+    "key": "yck_jymh07_com_7ec740",
+    "version": "1.0.0",
+    "description": "https://jymh07.com | 原规则 #550 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_jymh07_com_7ec740.js"
+  },
+  {
+    "name": "九妖漫画👙",
+    "key": "yck_mobile_jymhapp_com_8a316e",
+    "version": "1.0.0",
+    "description": "https://mobile.jymhapp.com | 原规则 #551 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_mobile_jymhapp_com_8a316e.js"
+  },
+  {
+    "name": "聚合漫画屋",
+    "key": "yck_www_52hah_com_d614e2",
+    "version": "1.0.0",
+    "description": "https://www.52hah.com | 原规则 #554 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_52hah_com_d614e2.js"
+  },
+  {
+    "name": "hani",
+    "key": "yck_hanime1_me_comics_cb571e",
+    "version": "1.0.0",
+    "description": "https://hanime1.me/comics | 原规则 #556 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_hanime1_me_comics_cb571e.js"
+  },
+  {
+    "name": "皑雪漫画",
+    "key": "yck_mh_ixacg_top_7b5902",
+    "version": "1.0.0",
+    "description": "https://mh.ixacg.top | 原规则 #562 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_mh_ixacg_top_7b5902.js"
+  },
+  {
+    "name": "漫蛙电信可用",
+    "key": "yck_manwasq_cc_288ecd",
+    "version": "1.0.0",
+    "description": "https://manwasq.cc | 原规则 #564 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_manwasq_cc_288ecd.js"
+  },
+  {
+    "name": "漫蛙电信可用",
+    "key": "yck_manwaso_cc_ea4683",
+    "version": "1.0.0",
+    "description": "https://manwaso.cc | 原规则 #565 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_manwaso_cc_ea4683.js"
+  },
+  {
+    "name": "漫蛙电信可用",
+    "key": "yck_manwaso_cc_2388d7",
+    "version": "1.0.0",
+    "description": "http://manwaso.cc | 原规则 #566 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_manwaso_cc_2388d7.js"
+  },
+  {
+    "name": "漫蛙电信可用",
+    "key": "yck_www_yymanhua_com_782a63",
+    "version": "1.0.0",
+    "description": "https://www.yymanhua.com | 原规则 #567 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_yymanhua_com_782a63.js"
+  },
+  {
+    "name": "漫蛙",
+    "key": "yck_manwasb_cc_f33456",
+    "version": "1.0.0",
+    "description": "https://manwasb.cc | 原规则 #568 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_manwasb_cc_f33456.js"
+  },
+  {
+    "name": "飞翔漫画",
+    "key": "yck_lmanhua_com_6d2fc7",
+    "version": "1.0.0",
+    "description": "https://lmanhua.com | 原规则 #569 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_lmanhua_com_6d2fc7.js"
+  },
+  {
+    "name": "漫趣阁",
+    "key": "yck_www_haokantxt_com_43eedc",
+    "version": "1.0.0",
+    "description": "https://www.haokantxt.com | 原规则 #570 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_haokantxt_com_43eedc.js"
+  },
+  {
+    "name": "鸟鸟韩漫",
+    "key": "yck_nnhanman_com_db5f6f",
+    "version": "1.0.0",
+    "description": "https://nnhanman.com | 原规则 #580 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_nnhanman_com_db5f6f.js"
+  },
+  {
+    "name": "Go追漫",
+    "key": "yck_mh_9xxsm_com_d9e8d6",
+    "version": "1.0.0",
+    "description": "https://mh.9xxsm.com | 原规则 #650 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_mh_9xxsm_com_d9e8d6.js"
+  },
+  {
+    "name": "日漫之家",
+    "key": "yck_rimanzhijia_com_s_ead540",
+    "version": "1.0.0",
+    "description": "https://rimanzhijia.com#s | 原规则 #653 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_rimanzhijia_com_s_ead540.js"
+  },
+  {
+    "name": "开心看漫画",
+    "key": "yck_kxkmh_top_05b8e9",
+    "version": "1.0.0",
+    "description": "https://kxkmh.top | 原规则 #654 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_kxkmh_top_05b8e9.js"
+  },
+  {
+    "name": "A漫",
+    "key": "yck_aman5_com_5b97b1",
+    "version": "1.0.0",
+    "description": "https://aman5.com | 原规则 #655 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_aman5_com_5b97b1.js"
+  },
+  {
+    "name": "AIOCMIC",
+    "key": "yck_aicomic_org_e7e7aa",
+    "version": "1.0.0",
+    "description": "https://aicomic.org | 原规则 #656 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_aicomic_org_e7e7aa.js"
+  },
+  {
+    "name": "漫啦",
+    "key": "yck_m_dongman_la_af4429",
+    "version": "1.0.0",
+    "description": "https://m.dongman.la | 原规则 #657 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_dongman_la_af4429.js"
+  },
+  {
+    "name": "🍊Go漫画",
+    "key": "yck_godamh_com_aeed2b",
+    "version": "1.0.0",
+    "description": "https://godamh.com | 原规则 #658 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_godamh_com_aeed2b.js"
+  },
+  {
+    "name": "如漫画",
+    "key": "yck_rumanhua_com_439db3",
+    "version": "1.0.0",
+    "description": "https://rumanhua.com | 原规则 #671 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_rumanhua_com_439db3.js"
+  },
+  {
+    "name": "国漫网",
+    "key": "yck_www_guomanwang_com_e17d6a",
+    "version": "1.0.0",
+    "description": "https://www.guomanwang.com | 原规则 #679 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_guomanwang_com_e17d6a.js"
+  },
+  {
+    "name": "读漫屋",
+    "key": "yck_dumanwu_com_a55ae9",
+    "version": "1.0.0",
+    "description": "https://dumanwu.com | 原规则 #680 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_dumanwu_com_a55ae9.js"
+  },
+  {
+    "name": "好国漫",
+    "key": "yck_m_haoguoman_net_6fe69c",
+    "version": "1.0.0",
+    "description": "https://m.haoguoman.net | 原规则 #681 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_haoguoman_net_6fe69c.js"
+  },
+  {
+    "name": "猪猪漫画",
+    "key": "yck_www_zhuzhumh_com_88ee99",
+    "version": "1.0.0",
+    "description": "https://www.zhuzhumh.com | 原规则 #682 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_zhuzhumh_com_88ee99.js"
+  },
+  {
+    "name": "無限動漫",
+    "key": "yck_www_8comic_com_a932d4",
+    "version": "1.0.0",
+    "description": "https://www.8comic.com | 原规则 #687 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_8comic_com_a932d4.js"
+  },
+  {
+    "name": "MangaRead",
+    "key": "yck_www_mangaread_org_37605c",
+    "version": "1.0.0",
+    "description": "https://www.mangaread.org | 原规则 #689 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_mangaread_org_37605c.js"
+  },
+  {
+    "name": "◯ 包子漫画web",
+    "key": "yck_cn_baozimhcn_com_161406",
+    "version": "1.0.0",
+    "description": "https://cn.baozimhcn.com | 原规则 #690 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_cn_baozimhcn_com_161406.js"
+  },
+  {
+    "name": "阅读分享",
+    "key": "yck_jmcomic_moe_a1969c",
+    "version": "1.0.0",
+    "description": "https://jmcomic.moe | 原规则 #696 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_jmcomic_moe_a1969c.js"
+  },
+  {
+    "name": "肉色漫画",
+    "key": "yck_m_roumh_com_f050a4",
+    "version": "1.0.0",
+    "description": "https://m.roumh.com | 原规则 #697 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_roumh_com_f050a4.js"
+  },
+  {
+    "name": "漫画居",
+    "key": "yck_m_manhuaju_com_aa67d2",
+    "version": "1.0.0",
+    "description": "http://m.manhuaju.com | 原规则 #704 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_manhuaju_com_aa67d2.js"
+  },
+  {
+    "name": "BL漫画",
+    "key": "yck_www_kanbl_com_6326b4",
+    "version": "1.0.0",
+    "description": "https://www.kanbl.com | 原规则 #709 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_kanbl_com_6326b4.js"
+  },
+  {
+    "name": "果果漫画",
+    "key": "yck_www_guoguom_com_e648a3",
+    "version": "1.0.0",
+    "description": "https://www.guoguom.com | 原规则 #724 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_guoguom_com_e648a3.js"
+  },
+  {
+    "name": "梦游漫画🌐",
+    "key": "yck_www_mumumh_com_fce86d",
+    "version": "1.0.0",
+    "description": "https://www.mumumh.com | 原规则 #725 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_mumumh_com_fce86d.js"
+  },
+  {
+    "name": "小姐姐漫画",
+    "key": "yck_jusebao_co_d6b50a",
+    "version": "1.0.0",
+    "description": "https://jusebao.co | 原规则 #733 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_jusebao_co_d6b50a.js"
+  },
+  {
+    "name": "死球",
+    "key": "yck_18comic2_one_775f57",
+    "version": "1.0.0",
+    "description": "https://18comic2.one | 原规则 #770 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_18comic2_one_775f57.js"
+  },
+  {
+    "name": "爱米推漫画📱🍙",
+    "key": "yck_m_imitui_com_5c9c81",
+    "version": "1.0.0",
+    "description": "https://m.imitui.com | 原规则 #781 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_imitui_com_5c9c81.js"
+  },
+  {
+    "name": "好漫8",
+    "key": "yck_www_haoman8_com_cb1a25",
+    "version": "1.0.0",
+    "description": "http://www.haoman8.com | 原规则 #787 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_haoman8_com_cb1a25.js"
+  },
+  {
+    "name": "笔趣阁漫画",
+    "key": "yck_www_biqug_org_ea03ba",
+    "version": "1.0.0",
+    "description": "https://www.biqug.org | 原规则 #789 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_biqug_org_ea03ba.js"
+  },
+  {
+    "name": "奇漫屋₁",
+    "key": "yck_m_qiman52_com_a07988",
+    "version": "1.0.0",
+    "description": "http://m.qiman52.com | 原规则 #790 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_qiman52_com_a07988.js"
+  },
+  {
+    "name": "ACG漫画网",
+    "key": "yck_www_acgomh_com_fa6a6f",
+    "version": "1.0.0",
+    "description": "https://www.acgomh.com | 原规则 #793 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_acgomh_com_fa6a6f.js"
+  },
+  {
+    "name": "来漫画",
+    "key": "yck_www_laimanhua8_com_204496",
+    "version": "1.0.0",
+    "description": "https://www.laimanhua8.com | 原规则 #796 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_laimanhua8_com_204496.js"
+  },
+  {
+    "name": "漫百库",
+    "key": "yck_www_manhuabaiku_com_dd90a2",
+    "version": "1.0.0",
+    "description": "https://www.manhuabaiku.com | 原规则 #797 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_manhuabaiku_com_dd90a2.js"
+  },
+  {
+    "name": "次元漫画📱📶💡",
+    "key": "yck_cymh_cc_aa9cf2",
+    "version": "1.0.0",
+    "description": "https://cymh.cc | 原规则 #799 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_cymh_cc_aa9cf2.js"
+  },
+  {
+    "name": "波洞",
+    "key": "yck_ymcdnyfqdapp_ikmmh_com_78b1c8",
+    "version": "1.0.0",
+    "description": "http://ymcdnyfqdapp.ikmmh.com | 原规则 #800 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_ymcdnyfqdapp_ikmmh_com_78b1c8.js"
+  },
+  {
+    "name": "漫画台₂",
+    "key": "yck_manhuatai_org_6a0eeb",
+    "version": "1.0.0",
+    "description": "http://manhuatai.org | 原规则 #801 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_manhuatai_org_6a0eeb.js"
+  },
+  {
+    "name": "奇漫屋₁",
+    "key": "yck_m_qiman53_com_d58700",
+    "version": "1.0.0",
+    "description": "http://m.qiman53.com | 原规则 #802 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_qiman53_com_d58700.js"
+  },
+  {
+    "name": "G站漫画",
+    "key": "yck_www_godamanga_com_bd0e32",
+    "version": "1.0.0",
+    "description": "https://www.godamanga.com | 原规则 #803 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_godamanga_com_bd0e32.js"
+  },
+  {
+    "name": "ZERO搬运网-M",
+    "key": "yck_www_zerobyw603_com_22ab72",
+    "version": "1.0.0",
+    "description": "http://www.zerobyw603.com | 原规则 #805 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_zerobyw603_com_22ab72.js"
+  },
+  {
+    "name": "漫客栈-A",
+    "key": "yck_comic_mkzhan_com_12aa19",
+    "version": "1.0.0",
+    "description": "http://comic.mkzhan.com | 原规则 #806 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_comic_mkzhan_com_12aa19.js"
+  },
+  {
+    "name": "Retsu",
+    "key": "yck_retsu_org_e37217",
+    "version": "1.0.0",
+    "description": "https://retsu.org | 原规则 #808 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_retsu_org_e37217.js"
+  },
+  {
+    "name": "Komiic漫画",
+    "key": "yck_komiic_com_b48d48",
+    "version": "1.0.0",
+    "description": "https://komiic.com | 原规则 #810 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_komiic_com_b48d48.js"
+  },
+  {
+    "name": "风车漫画",
+    "key": "yck_m_qyy158_com_44a9b1",
+    "version": "1.0.0",
+    "description": "https://m.qyy158.com | 原规则 #814 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_m_qyy158_com_44a9b1.js"
+  },
+  {
+    "name": "拷贝漫画💎",
+    "key": "yck_copymanga_site_8db9f8",
+    "version": "1.0.0",
+    "description": "https://copymanga.site | 原规则 #816 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_copymanga_site_8db9f8.js"
+  },
+  {
+    "name": "如漫画",
+    "key": "yck_rumanhua1_com_eb6a95",
+    "version": "1.0.0",
+    "description": "http://rumanhua1.com | 原规则 #819 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_rumanhua1_com_eb6a95.js"
+  },
+  {
+    "name": "再漫画",
+    "key": "yck_v4api_zaimanhua_com_10d5b6",
+    "version": "1.0.0",
+    "description": "https://v4api.zaimanhua.com | 原规则 #821 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_v4api_zaimanhua_com_10d5b6.js"
+  },
+  {
+    "name": "◯ 177漫画",
+    "key": "yck_www_177picyy_com_6df80c",
+    "version": "1.0.0",
+    "description": "https://www.177picyy.com | 原规则 #822 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_177picyy_com_6df80c.js"
+  },
+  {
+    "name": "◯ 18H",
+    "key": "yck_18h_mm_cg_com_cdeccd",
+    "version": "1.0.0",
+    "description": "https://18h.mm-cg.com | 原规则 #823 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_18h_mm_cg_com_cdeccd.js"
+  },
+  {
+    "name": "kuronavi漫画raw",
+    "key": "yck_kuronavi_blog_1514f7",
+    "version": "1.0.0",
+    "description": "https://kuronavi.blog | 原规则 #824 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_kuronavi_blog_1514f7.js"
+  },
+  {
+    "name": "如漫画",
+    "key": "yck_rumanhua2_com_acd2bf",
+    "version": "1.0.0",
+    "description": "http://rumanhua2.com | 原规则 #825 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_rumanhua2_com_acd2bf.js"
+  },
+  {
+    "name": "松子漫画",
+    "key": "yck_songzimanhua_com_a56eca",
+    "version": "1.0.0",
+    "description": "https://songzimanhua.com | 原规则 #830 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_songzimanhua_com_a56eca.js"
+  },
+  {
+    "name": "哔咔漫画(bikahub)",
+    "key": "yck_bikahub_net_db4024",
+    "version": "1.0.0",
+    "description": "https://bikahub.net | 原规则 #832 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_bikahub_net_db4024.js"
+  },
+  {
+    "name": "◯ 拷贝漫画 2026",
+    "key": "yck_api_copy202602_com_d8b358",
+    "version": "1.0.0",
+    "description": "https://api.copy202602.com | 原规则 #833 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_api_copy202602_com_d8b358.js"
+  },
+  {
+    "name": "图库漫画",
+    "key": "yck_www_tuku_cc_c34b42",
+    "version": "1.0.0",
+    "description": "https://www.tuku.cc | 原规则 #834 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_tuku_cc_c34b42.js"
+  },
+  {
+    "name": "酷看漫画AI版V1.1",
+    "key": "yck_www_kkwebtoon_com_c5cad6",
+    "version": "1.0.0",
+    "description": "https://www.kkwebtoon.com | 原规则 #835 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_kkwebtoon_com_c5cad6.js"
+  },
+  {
+    "name": "酷看漫画AI版V1.4",
+    "key": "yck_kkwebtoon_com_11e026",
+    "version": "1.0.0",
+    "description": "https://kkwebtoon.com | 原规则 #836 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_kkwebtoon_com_11e026.js"
+  },
+  {
+    "name": "漫画客",
+    "key": "yck_yumanhua_com_9d6fc4",
+    "version": "1.0.0",
+    "description": "http://yumanhua.com | 原规则 #837 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_yumanhua_com_9d6fc4.js"
+  },
+  {
+    "name": "W漫画",
+    "key": "yck_www_wmanhua_com_1fc713",
+    "version": "1.0.0",
+    "description": "https://www.wmanhua.com | 原规则 #838 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_wmanhua_com_1fc713.js"
+  },
+  {
+    "name": "漫画库",
+    "key": "yck_www_manhuaku_com_cn_c12f06",
+    "version": "1.0.0",
+    "description": "https://www.manhuaku.com.cn | 原规则 #839 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_manhuaku_com_cn_c12f06.js"
+  },
+  {
+    "name": "非常爱漫V10",
+    "key": "yck_www_veryim_com_956f85",
+    "version": "1.0.0",
+    "description": "http://www.veryim.com | 原规则 #840 | 声明式规则",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_veryim_com_956f85.js"
+  },
+  {
+    "name": "笨狗漫画v18（搜索无封面）",
+    "key": "yck_www_bengou_co_d2d84b",
+    "version": "1.0.0",
+    "description": "https://www.bengou.co | 原规则 #841 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_bengou_co_d2d84b.js"
+  },
+  {
+    "name": "开心漫",
+    "key": "yck_www_kaixinman_com_352572",
+    "version": "1.0.0",
+    "description": "https://www.kaixinman.com | 原规则 #842 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_kaixinman_com_352572.js"
+  },
+  {
+    "name": "古风漫画",
+    "key": "yck_gfmh_app_3cc23f",
+    "version": "1.0.0",
+    "description": "https://gfmh.app | 原规则 #843 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_gfmh_app_3cc23f.js"
+  },
+  {
+    "name": "瓜子漫画（发现页修复）",
+    "key": "yck_www_guazimanhua_com_404a0f",
+    "version": "1.0.0",
+    "description": "https://www.guazimanhua.com | 原规则 #844 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_guazimanhua_com_404a0f.js"
+  },
+  {
+    "name": "顶漫画（发现页修复）",
+    "key": "yck_www_dingmanhua_com_042085",
+    "version": "1.0.0",
+    "description": "https://www.dingmanhua.com | 原规则 #845 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_dingmanhua_com_042085.js"
+  },
+  {
+    "name": "TIBIU漫画（BL警告）",
+    "key": "yck_www_tibiu_net_3e4420",
+    "version": "1.0.0",
+    "description": "https://www.tibiu.net | 原规则 #846 | 含JS片段",
+    "url": "https://cdn.jsdelivr.net/gh/aSampras/venera-sources@main/scripts/yck_www_tibiu_net_3e4420.js"
+  }
+]
